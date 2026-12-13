@@ -1,0 +1,210 @@
+// RescateIA - Esquema de datos multi-tenant (Agencia -> Negocios)
+// Compatible con PostgreSQL (local, Supabase o Neon).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─────────────────────────────── Enums ───────────────────────────────
+
+enum Role {
+  ADMIN // Dueño de la agencia: ve y gestiona todos los negocios
+  CLIENT // Dueño de un negocio concreto: solo ve sus datos
+}
+
+enum CallMode {
+  FORWARD_FIRST // El número Twilio es público; primero se llama al dueño y si no contesta, rescate
+  CONDITIONAL_REDIRECT // El dueño desvía (**61*) hacia Twilio: toda llamada entrante ya es perdida
+}
+
+enum AiTone {
+  TUTEO
+  USTED
+}
+
+enum CallStatus {
+  RINGING
+  FORWARDING
+  ANSWERED
+  MISSED
+  BUSY
+  FAILED
+  IGNORED // anónimo, negocio inactivo, etc.
+  SIMULATED
+}
+
+enum RescueChannel {
+  WHATSAPP
+  SMS
+  SIMULATOR
+  NONE
+}
+
+enum Urgency {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum LeadStatus {
+  NEW
+  QUALIFYING
+  QUALIFIED
+  HANDOFF
+  BOOKED
+  LOST
+}
+
+enum Channel {
+  WHATSAPP
+  SMS
+  SIMULATOR
+}
+
+enum MessageDirection {
+  INBOUND
+  OUTBOUND
+}
+
+enum MessageSender {
+  CUSTOMER
+  AI
+  HUMAN
+  SYSTEM
+}
+
+// ─────────────────────────────── Modelos ───────────────────────────────
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  name         String
+  role         Role      @default(CLIENT)
+  businessId   String?
+  business     Business? @relation(fields: [businessId], references: [id], onDelete: SetNull)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([businessId])
+}
+
+model Business {
+  id               String   @id @default(cuid())
+  name             String
+  slug             String   @unique
+  vertical         String // Taller, Clínica dental, Fisioterapia, Reformas, Fontanería...
+  address          String?
+  timezone         String   @default("Europe/Madrid")
+  averageTicketEur Int      @default(150)
+
+  // Telefonía
+  twilioPhoneNumber         String?  @unique // E.164, p. ej. +34911234567
+  ownerForwardPhone         String? // Teléfono real del negocio
+  ownerNotificationWhatsApp String? // WhatsApp del dueño para alertas de leads
+  callMode                  CallMode @default(CONDITIONAL_REDIRECT)
+  ringTimeoutSeconds        Int      @default(15)
+
+  // Base de conocimiento IA
+  aiTone              AiTone  @default(TUTEO)
+  businessHours       String  @default("") @db.Text
+  servicesAndPricing  String  @default("") @db.Text
+  faqAndRules         String  @default("") @db.Text
+  bookingUrl          String?
+  whatsappTemplateSid String?
+  smsFallbackEnabled  Boolean @default(true)
+  cooldownMinutes     Int     @default(120)
+  isActive            Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  users         User[]
+  callLogs      CallLog[]
+  leads         Lead[]
+  conversations Conversation[]
+}
+
+model CallLog {
+  id              String        @id @default(cuid())
+  businessId      String
+  business        Business      @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  twilioCallSid   String?       @unique
+  fromPhone       String
+  toPhone         String
+  status          CallStatus    @default(RINGING)
+  dialCallStatus  String? // valor bruto devuelto por Twilio en <Dial action>
+  rescueTriggered Boolean       @default(false)
+  rescueChannel   RescueChannel @default(NONE)
+  rescueSkipReason String? // p. ej. "cooldown", "anonymous", "inactive"
+  leadId          String?
+  lead            Lead?         @relation(fields: [leadId], references: [id], onDelete: SetNull)
+  createdAt       DateTime      @default(now())
+
+  @@index([businessId, createdAt])
+  @@index([businessId, fromPhone, createdAt])
+}
+
+model Lead {
+  id                String     @id @default(cuid())
+  businessId        String
+  business          Business   @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  phone             String
+  customerName      String?
+  serviceNeeded     String?
+  urgency           Urgency    @default(MEDIUM)
+  preferredSchedule String?
+  estimatedValueEur Int?
+  status            LeadStatus @default(NEW)
+  notes             String?    @db.Text
+  ownerNotified     Boolean    @default(false)
+  ownerNotifiedAt   DateTime?
+  lastRescueAt      DateTime?
+  isSimulation      Boolean    @default(false)
+  createdAt         DateTime   @default(now())
+  updatedAt         DateTime   @updatedAt
+
+  conversations Conversation[]
+  callLogs      CallLog[]
+
+  @@index([businessId, status])
+  @@index([businessId, phone])
+  @@index([businessId, createdAt])
+}
+
+model Conversation {
+  id            String    @id @default(cuid())
+  businessId    String
+  business      Business  @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  leadId        String
+  lead          Lead      @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  channel       Channel   @default(WHATSAPP)
+  aiPaused      Boolean   @default(false)
+  isClosed      Boolean   @default(false)
+  lastMessageAt DateTime  @default(now())
+  lastInboundAt DateTime? // para la ventana de 24h de WhatsApp
+  createdAt     DateTime  @default(now())
+
+  messages Message[]
+
+  @@index([businessId, lastMessageAt])
+  @@index([leadId])
+}
+
+model Message {
+  id               String           @id @default(cuid())
+  conversationId   String
+  conversation     Conversation     @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  direction        MessageDirection
+  sender           MessageSender
+  body             String           @db.Text
+  twilioMessageSid String?          @unique
+  createdAt        DateTime         @default(now())
+
+  @@index([conversationId, createdAt])
+}
