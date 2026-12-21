@@ -13,7 +13,7 @@ N = nº de empresas en rango 15-35 M€. Total = suma.
 | 6 | Lead-gen / comparadores / performance | ES+PT | Google/Meta/TikTok Ads | 5 | 1 | 3 | 4 | 13 | en curso (21-12) — funciona |
 | 7 | Alquiler vacacional / gestores de apartamentos | ES+PT | OTAs, limpieza, suministros, ads | 3 | 4 | 4 | 3 | 14 | pendiente |
 | 8 | Rent-a-car / transfers / chófer | ES+PT | Flota, combustible, peajes, OTAs | 4 | 4 | 3 | 3 | 14 | pendiente |
-| 9 | Viajes de estudios / campamentos / idiomas en el extranjero | ES+PT | Vuelos, alojamiento, escuelas fuera | 4 | 5 | 5 | 3 | 17 | pendiente |
+| 9 | Viajes de estudios / fin de curso / idiomas en el extranjero | ES+PT | Vuelos, alojamiento, escuelas fuera, parques | 4 | 5 | 5 | 3 | 17 | pendiente — prioridad alta (Wasting Time, Cum Laude) |
 | 10 | Turismo deportivo y de eventos (maratones, golf, surf, pádel, F1) | ES+PT | Entradas, hoteles, inscripciones | 4 | 5 | 5 | 2 | 16 | pendiente |
 | 11 | Agencias de viajes religiosos / peregrinaciones (Fátima, Camino, Tierra Santa) | ES+PT | Vuelos chárter, hoteles | 4 | 5 | 5 | 2 | 16 | pendiente |
 | 12 | Producción audiovisual / rodajes (location services) | ES+PT | Hoteles, vuelos, alquileres para equipos | 4 | 4 | 5 | 3 | 16 | pendiente |
@@ -23,3 +23,13 @@ N = nº de empresas en rango 15-35 M€. Total = suma.
 | 16 | Formación online / academias con mucha captación | ES+PT | Ads | 4 | 1 | 4 | 3 | 12 | pendiente |
 | 17 | Marketplaces / e-commerce DTC | ES+PT | Ads, SaaS, logística | 4 | 1 | 3 | 4 | 12 | pendiente |
 | 18 | Empresas de trabajo temporal con desplazamientos (ETT para hostelería/eventos) | ES+PT | Viajes y alojamiento del personal | 3 | 4 | 5 | 3 | 15 | pendiente |
+| 19 | Agencias de performance que pagan los medios de sus clientes (virtuales por cuenta de cliente) | ES+PT | Google/Meta Ads de terceros | 5 | 1 | 4 | 3 | 13 | pendiente (idea prospector 21-12) |
+| 20 | Despachos de abogados de consumo / legaltech (Segunda Oportunidad, reclamaciones) | ES | Ads + tasas judiciales | 4 | 1 | 5 | 2 | 12 | pendiente (idea prospector 21-12) |
+| 21 | Edtech / FP online (Ilerna, Universae, ThePower...) | ES+PT | Ads (15-35% de ventas) | 4 | 1 | 4 | 3 | 12 | pendiente (idea prospector 21-12) |
+| 22 | Turismo médico capilar y dental | ES+PT | Ads + viajes y hoteles de pacientes | 4 | 4 | 5 | 2 | 15 | pendiente (idea prospector 21-12) |
+| 23 | Gestorías de tráfico para rent-a-car en Canarias y Baleares | ES | Tasas DGT + travel | 4 | 3 | 5 | 2 | 14 | pendiente (idea prospector 21-12) |
+| 24 | Servicers / gestoras de carteras inmobiliarias de bancos y fondos | ES | ITP, IBI, plusvalías en masa | 5 | 1 | 4 | 3 | 13 | pendiente (idea prospector 21-12) |
+| 25 | Importadores de coches usados de Alemania (Murcia, Valencia) | ES | IEDMT, tasas DGT | 4 | 2 | 5 | 3 | 14 | pendiente (idea prospector 21-12) |
+| 26 | Bedbanks y OTAs medianas de paquetes dinámicos | ES+PT | Hoteles con tarjeta virtual por reserva | 5 | 5 | 4 | 3 | 17 | pendiente (idea prospector 21-12) |
+| 27 | Hospitality deportivo / viajes de clubes | ES+PT | Entradas, hoteles, vuelos | 4 | 5 | 5 | 2 | 16 | pendiente (idea prospector 21-12) |
+| 28 | DMCs de Madeira y Azores con venta online | PT | Hoteles, actividades | 4 | 5 | 5 | 2 | 16 | pendiente (idea prospector 21-12) |
