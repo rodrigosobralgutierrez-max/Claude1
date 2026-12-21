@@ -38,3 +38,10 @@ junto con `prospeccion/BRIEF_PROSPECTOR.md` (ICP detallado y formato de datos).
 - El gasto con tarjeta es casi siempre una estimación: explicar la lógica y poner confianza alta/media/baja.
 - Aprendizaje: cuando el usuario diga qué funciona o no (sectores, empresas cerradas, rechazos), anotarlo en
   `prospeccion/aprendizajes.md` y en `prospeccion/verticales.md`.
+
+## Red: dominios a permitir en el entorno (para verificar cuentas y razones sociales)
+www.einforma.com, www.infocif.es, www.empresia.es, librebor.me, www.axesor.es, infonif.economia3.com,
+www.eleconomista.es, ranking-empresas.eleconomista.es, empresite.eleconomista.es, www.boe.es, www.racius.com,
+www.einforma.pt, www.portugalio.com, www.hosteltur.com, www.preferente.com, www.publituris.pt,
+www.expansion.com, cincodias.elpais.com, www.facebook.com (Ad Library), adstransparency.google.com
+Si no están permitidos, los agentes trabajan solo con WebSearch y marcan como "no verificado" lo que no confirmen.
