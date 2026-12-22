@@ -13,7 +13,7 @@ N = nº de empresas en rango 15-35 M€. Total = suma.
 | 6 | Lead-gen / comparadores / performance | ES+PT | Google/Meta/TikTok Ads | 5 | 1 | 3 | 4 | 13 | en curso (21-12) — funciona |
 | 7 | Alquiler vacacional / gestores de apartamentos | ES+PT | OTAs, limpieza, suministros, ads | 3 | 4 | 4 | 3 | 14 | pendiente |
 | 8 | Rent-a-car / transfers / chófer | ES+PT | Flota, combustible, peajes, OTAs | 4 | 4 | 3 | 3 | 14 | pendiente |
-| 9 | Viajes de estudios / fin de curso / idiomas en el extranjero | ES+PT | Vuelos, alojamiento, escuelas fuera, parques | 4 | 5 | 5 | 3 | 17 | pendiente — prioridad alta (Wasting Time, Cum Laude) |
+| 9 | Viajes de estudios / fin de curso / idiomas en el extranjero | ES+PT | Vuelos, alojamiento, escuelas fuera, parques | 4 | 5 | 5 | 1 | 15 | en curso (22-12) — pocas en rango; 1 al maestro, 4 en reserva |
 | 10 | Turismo deportivo y de eventos (maratones, golf, surf, pádel, F1) | ES+PT | Entradas, hoteles, inscripciones | 4 | 5 | 5 | 2 | 16 | pendiente |
 | 11 | Agencias de viajes religiosos / peregrinaciones (Fátima, Camino, Tierra Santa) | ES+PT | Vuelos chárter, hoteles | 4 | 5 | 5 | 2 | 16 | pendiente |
 | 12 | Producción audiovisual / rodajes (location services) | ES+PT | Hoteles, vuelos, alquileres para equipos | 4 | 4 | 5 | 3 | 16 | pendiente |
@@ -33,3 +33,10 @@ N = nº de empresas en rango 15-35 M€. Total = suma.
 | 26 | Bedbanks y OTAs medianas de paquetes dinámicos | ES+PT | Hoteles con tarjeta virtual por reserva | 5 | 5 | 4 | 3 | 17 | pendiente (idea prospector 21-12) |
 | 27 | Hospitality deportivo / viajes de clubes | ES+PT | Entradas, hoteles, vuelos | 4 | 5 | 5 | 2 | 16 | pendiente (idea prospector 21-12) |
 | 28 | DMCs de Madeira y Azores con venta online | PT | Hoteles, actividades | 4 | 5 | 5 | 2 | 16 | pendiente (idea prospector 21-12) |
+| 29 | Grandes viajes / viajes a medida y en grupo vendidos online (tour operadores digitales) | ES+PT | Hoteles, vuelos y receptivos en destino (divisa) + ads | 5 | 5 | 4 | 3 | 17 | en curso (22-12) — nueva; la que mejor rinde hoy (7 al maestro) |
+| 30 | OPC: secretarías técnicas de congresos médicos y gestión de asociaciones | ES+PT | Bloques de hotel, vuelos de ponentes, sedes, catering | 4 | 5 | 5 | 1 | 15 | en curso (22-12) — nueva; casi todas < 6 M€, en rango solo filiales y housing |
+| 31 | Operadores de apartamentos flexibles / apartahoteles digitales (tipo Gaiarooms, Limehome) | ES+PT | Mobiliario, suministros, limpieza, SaaS y ads; comisiones de OTA normalmente no van con tarjeta | 3 | 4 | 4 | 3 | 14 | pendiente — nueva (22-12) |
+| 32 | Montadores de stands para ferias internacionales | ES+PT | Viajes de montadores, servicios de recinto ferial, transporte, materiales | 3 | 3 | 5 | 2 | 13 | pendiente — nueva (22-12) |
+| 33 | eSIM, visados y servicios online al viajero | ES+PT | Ads + tasas consulares + proveedores digitales | 5 | 3 | 5 | 1 | 14 | pendiente (idea prospector 22-12) |
+| 34 | Camino de Santiago y senderismo organizado online (Xacobeo 2027) | ES+PT | Muchos pagos pequeños a alojamientos + ads | 4 | 5 | 5 | 1 | 15 | pendiente (idea prospector 22-12) — urgente por fecha |
+| 35 | Alojamiento oficial de congresos y ferias (housing) | ES+PT | Compra masiva de hotel | 5 | 5 | 5 | 1 | 16 | pendiente (idea prospector 22-12) |

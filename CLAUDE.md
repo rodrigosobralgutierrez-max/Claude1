@@ -20,8 +20,8 @@ junto con `prospeccion/BRIEF_PROSPECTOR.md` (ICP detallado y formato de datos).
 ## Agentes (`.claude/agents/`)
 | Agente | Modelo | Rol |
 |---|---|---|
-| `director-verticales` | opus | Detecta y prioriza verticales nuevas; asigna al prospector la vertical del día. |
-| `prospector` | opus | El más potente. Encuentra razones sociales (pequeña + matriz) con gasto con tarjeta ≥ 1 M€. |
+| `director-verticales` | claude-opus-5-6 | Detecta y prioriza verticales nuevas; asigna al prospector la vertical del día. |
+| `prospector` | claude-opus-5-6 | El más potente. Encuentra razones sociales (pequeña + matriz) con gasto con tarjeta ≥ 1 M€. |
 | `verificador` | sonnet | Revisa los lotes: razón social, rango de facturación, duplicados, exclusiones, coherencia del gasto. |
 | `revisor-ventas` | sonnet | Revisa emails/outreach antes de enviarlos (MEDDIC). |
 

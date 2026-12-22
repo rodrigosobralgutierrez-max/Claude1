@@ -138,7 +138,8 @@ def main():
 
     out = os.path.join(BASE, "output")
     os.makedirs(out, exist_ok=True)
-    escribir_xlsx(nuevas, os.path.join(out, f"Prospeccion_{fecha}.xlsx"), f"Nuevas {fecha}")
+    del_dia = [r for r in todas if r.get("fecha") == fecha]
+    escribir_xlsx(del_dia, os.path.join(out, f"Prospeccion_{fecha}.xlsx"), f"Nuevas {fecha}")
     escribir_xlsx(todas, os.path.join(out, "Prospeccion_MAESTRO.xlsx"), "Maestro")
     print(f"{len(nuevas)} empresas nuevas ({dup} duplicadas descartadas). Maestro: {len(todas)}.")
 
