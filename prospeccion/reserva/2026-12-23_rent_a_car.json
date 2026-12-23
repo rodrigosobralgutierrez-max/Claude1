@@ -1,0 +1,21 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Rent-a-car vacacional de aeropuerto",
+    "empresa_objetivo": "VANRELL LUXURY CARS, S.L.",
+    "nif": "no verificado",
+    "facturacion_objetivo_meur": null,
+    "anio_facturacion": null,
+    "matriz_grupo": "Posible grupo con GRUP VANRELL MOREY, S.L. y F. VANRELL 1946, S.L. (vínculo no verificado)",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 0.9,
+    "tipo_gasto": "Proveedores (combustible, taller y recambios, limpieza) + Impuestos/tasas (IVTM, tasas DGT) + Ads",
+    "que_venderle": "Tarjeta cashback por oficina para combustible y taller, solo si varias sociedades del grupo contratan juntas",
+    "logica_estimacion": "Sin cifra exacta. Iberinform: tramo 6-15 M€ (año no visible). Puesto nacional 19.595 en 2024 equivale a ~15,1 M€, SOLO como cribado. 15,1 x 6% (supuesto) ≈ 0,9 M€: por sí sola NO llega al mínimo de 1 M€. Solo tendría sentido sumando Grup Vanrell Morey (puesto 27.598 en 2023, ~10,7 M€ de cribado).",
+    "senales": "Ventas +228% en el último año y 67 empleados en 2024 (eInforma). Domicilio en Alcúdia, donde tiene su sede la marca Rent a Car Vanrell, con varias oficinas en Mallorca y servicio en el aeropuerto de Palma; que la marca pertenezca a esta sociedad no está verificado.",
+    "web": "rentacarvanrell.com (vínculo con la sociedad no verificado)",
+    "fuentes": "https://ranking-empresas.eleconomista.es/VANRELL-LUXURY-CARS.html ; https://ranking-empresas.eleconomista.es/GRUP-VANRELL-MOREY.html ; https://www.iberinform.es/empresa/8215967/vanrell-luxury-cars ; https://www.einforma.com/informacion-empresa/vanrell-luxury-cars ; https://empresite.eleconomista.es/VANRELL-LUXURY-CARS.html",
+    "confianza": "baja",
+    "motivo_reserva": "Facturación no verificada y gasto estimado por debajo de 1 M€ salvo que se sume el grupo; confirmar cuentas y vínculo societario"
+  }
+]

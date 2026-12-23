@@ -12,11 +12,11 @@ N = nº de empresas en rango 15-35 M€. Total = suma.
 | 5 | Gestorías hipotecarias | ES | ITP/AJD, notaría, registro | 5 | 1 | 3 | 3 | 12 | en curso (21-12) — funciona |
 | 6 | Lead-gen / comparadores / performance | ES+PT | Google/Meta/TikTok Ads | 5 | 1 | 3 | 4 | 13 | en curso (21-12) — funciona |
 | 7 | Alquiler vacacional / gestores de apartamentos | ES+PT | OTAs, limpieza, suministros, ads | 3 | 4 | 4 | 3 | 14 | pendiente |
-| 8 | Rent-a-car / transfers / chófer | ES+PT | Flota, combustible, peajes, OTAs | 4 | 4 | 3 | 3 | 14 | pendiente |
+| 8 | Rent-a-car independientes (y transfers / chófer) | ES+PT | Combustible, peajes, taller y recambios, IVTM y tasas DGT (solo ES), ads. La compra de flota y las comisiones de brókers normalmente no van con tarjeta | 2 | 4 | 3 | 2 | 11 | en curso (23-12) — CNAE 7711: 956 sociedades en el ranking; Topcar, puesto 23, ya factura 69,8 M€, así que el rango queda por debajo de ese puesto; RESULTADO 23-12: solo 2 al maestro, confianza baja, PT nada; el gasto liquidable con tarjeta puede ser < 1 M€. No repetir sin cuentas reales |
 | 9 | Viajes de estudios / fin de curso / idiomas en el extranjero | ES+PT | Vuelos, alojamiento, escuelas fuera, parques | 4 | 5 | 5 | 1 | 15 | en curso (22-12) — pocas en rango; 1 al maestro, 4 en reserva |
 | 10 | Turismo deportivo y de eventos (maratones, golf, surf, pádel, F1) | ES+PT | Entradas, hoteles, inscripciones | 4 | 5 | 5 | 2 | 16 | pendiente |
 | 11 | Agencias de viajes religiosos / peregrinaciones (Fátima, Camino, Tierra Santa) | ES+PT | Vuelos chárter, hoteles | 4 | 5 | 5 | 2 | 16 | pendiente |
-| 12 | Producción audiovisual / rodajes (location services) | ES+PT | Hoteles, vuelos, alquileres para equipos | 4 | 4 | 5 | 3 | 16 | pendiente |
+| 12 | Producción audiovisual / rodajes (location services) | ES+PT | Hoteles, vuelos, alquileres para equipos | 4 | 4 | 5 | 2 | 15 | pendiente — N baja a 2 (23-12): rodajes internacionales de socios de Profilm, ~104 M€ en 2025 (-20%); mercado pequeño |
 | 13 | Tripulaciones / marine services / yates (Baleares, Algarve) | ES+PT | Combustible, marinas, proveedores | 4 | 4 | 5 | 2 | 15 | pendiente |
 | 14 | Compraventa / importación de coches de ocasión | ES | Impuesto de matriculación, ITP, subastas | 5 | 2 | 4 | 3 | 14 | pendiente |
 | 15 | Empresas de reubicación / movilidad internacional de empleados | ES+PT | Vuelos, hoteles, alquileres temporales | 4 | 5 | 5 | 2 | 16 | pendiente |
@@ -30,7 +30,7 @@ N = nº de empresas en rango 15-35 M€. Total = suma.
 | 23 | Gestorías de tráfico para rent-a-car en Canarias y Baleares | ES | Tasas DGT + travel | 4 | 3 | 5 | 2 | 14 | pendiente (idea prospector 21-12) |
 | 24 | Servicers / gestoras de carteras inmobiliarias de bancos y fondos | ES | ITP, IBI, plusvalías en masa | 5 | 1 | 4 | 3 | 13 | pendiente (idea prospector 21-12) |
 | 25 | Importadores de coches usados de Alemania (Murcia, Valencia) | ES | IEDMT, tasas DGT | 4 | 2 | 5 | 3 | 14 | pendiente (idea prospector 21-12) |
-| 26 | Bedbanks y OTAs medianas de paquetes dinámicos | ES+PT | Hoteles con tarjeta virtual por reserva | 5 | 5 | 4 | 3 | 17 | pendiente (idea prospector 21-12) |
+| 26 | Intermediarios de reservas: bedbanks, mayoristas B2B, OTAs medianas y venta de entradas (ticketing) | ES+PT | Hoteles y entradas con tarjeta virtual por reserva | 5 | 5 | 4 | 1 | 15 | en curso (23-12) — en CNAE 7990 solo ~4 sociedades entre 14 y 40 M€ vistas; el resto hay que sacarlo de CNAE 7911. CNAE 7912 es poco denso (el puesto 10 factura ~9,7 M€); RESULTADO 23-12: 2 al maestro (Hellotickets, Suntransfers), 6 en reserva; da poco volumen |
 | 27 | Hospitality deportivo / viajes de clubes | ES+PT | Entradas, hoteles, vuelos | 4 | 5 | 5 | 2 | 16 | pendiente (idea prospector 21-12) |
 | 28 | DMCs de Madeira y Azores con venta online | PT | Hoteles, actividades | 4 | 5 | 5 | 2 | 16 | pendiente (idea prospector 21-12) |
 | 29 | Grandes viajes / viajes a medida y en grupo vendidos online (tour operadores digitales) | ES+PT | Hoteles, vuelos y receptivos en destino (divisa) + ads | 5 | 5 | 4 | 3 | 17 | en curso (22-12) — nueva; la que mejor rinde hoy (7 al maestro) |
@@ -40,3 +40,9 @@ N = nº de empresas en rango 15-35 M€. Total = suma.
 | 33 | eSIM, visados y servicios online al viajero | ES+PT | Ads + tasas consulares + proveedores digitales | 5 | 3 | 5 | 1 | 14 | pendiente (idea prospector 22-12) |
 | 34 | Camino de Santiago y senderismo organizado online (Xacobeo 2027) | ES+PT | Muchos pagos pequeños a alojamientos + ads | 4 | 5 | 5 | 1 | 15 | pendiente (idea prospector 22-12) — urgente por fecha |
 | 35 | Alojamiento oficial de congresos y ferias (housing) | ES+PT | Compra masiva de hotel | 5 | 5 | 5 | 1 | 16 | pendiente (idea prospector 22-12) |
+| 36 | Receptivos especializados por mercado de origen (Asia, Latinoamérica, EE. UU., Francia...) y filiales ibéricas de touroperadores extranjeros | ES+PT | Hoteles, restaurantes, entradas y guías de circuitos en ruta | 5 | 5 | 4 | 4 | 18 | en curso (23-12) — nueva; CNAE 7911: 2.479 sociedades en el ranking, el rango de 15-35 M€ cae hacia los puestos 65-125 (estimación); RESULTADO 23-12: 3 al maestro con confianza baja, 5 en reserva; PT sin cifras accesibles |
+| 37 | Consignatarias y viajes de tripulaciones (crew travel) | ES+PT | Vuelos, hoteles y transfers de tripulantes; tasas y suministros en puerto | 4 | 5 | 5 | 2 | 16 | pendiente — nueva (23-12); densidad sin comprobar |
+| 38 | Webs de traslados y movilidad para viajeros (tipo Suntransfers) | ES+PT | Ads, afiliación y pago a transportistas | 5 | 4 | 5 | 1 | 15 | pendiente (idea prospector 23-12) |
+| 39 | Plataformas que venden en bruto y contabilizan solo su comisión (grandes en prensa, 15-35 M€ en cuentas) | ES+PT | Ads + compra a proveedores | 5 | 4 | 4 | 3 | 16 | pendiente (idea prospector 23-12) — empezar por Stayforlong, S.L. |
+| 40 | Circuitos en autocar por Europa para viajeros latinoamericanos | ES | Hoteles, peajes, restaurantes y entradas en varios países y divisas | 5 | 5 | 5 | 2 | 17 | pendiente (idea prospector 23-12) |
+| 41 | Autocares turísticos y transfers en islas y costa | ES+PT | Combustible, peajes, taller | 4 | 3 | 4 | 3 | 14 | pendiente (idea prospector 23-12) |
