@@ -44,7 +44,11 @@ ANCHOS = {"empresa_objetivo": 38, "matriz_grupo": 34, "que_venderle": 45, "logic
 
 
 def norm(s):
-    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+    s = str(s or "")
+    sin_marca = re.sub(r"\([^)]*\)", "", s)  # "X, S.L. (marca Y)" == "X, S.L."
+    if sin_marca.strip() and "no verificad" not in sin_marca.lower():
+        s = sin_marca
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"\b(s\.?l\.?u?|s\.?a\.?u?|lda|unipessoal|sociedad limitada|sociedad anonima)\b", "", s)
     return re.sub(r"[^a-z0-9]", "", s)
 

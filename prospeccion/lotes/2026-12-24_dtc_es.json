@@ -11,11 +11,11 @@
     "gasto_tarjeta_estimado_meur": 2.3,
     "tipo_gasto": "Ads (Meta, Google, TikTok) + software",
     "que_venderle": "Tarjeta cashback para anuncios, virtuales por campaña y país, y cuenta multidivisa (fabrica sobre todo en India y vende en varios países)",
-    "logica_estimacion": "Supuestos propios: 80% de venta online propia (la prensa solo dice 'esencialmente online') = 22,6 M€; anuncios al 10%, suelo del rango 10-20% del encargo = 2,3 M€. No se cuentan fabricación, tiendas, nóminas ni logística. Riesgo común: si Meta/Google facturan a crédito o paga una agencia, esa parte no pasa por tarjeta (sin dato público).",
-    "senales": "Cifra 2024 de prensa (28,3 M€; ebitda 5,8 M€), coherente con las ~272 crore de rupias del año fiscal 2025 del folleto de Lenskart. Otro medio (Merca2) dice 'más de 30 M€' en 2024: se usa la menor. Prevé 15 aperturas hasta marzo de 2027, lo que baja el peso online. No hay cifra de 2025. Aviso: con Lenskart en el capital, la tesorería puede decidirse fuera de España.",
+    "logica_estimacion": "AVISO QC: supera 1 M€ solo por un supuesto propio de % de publicidad sobre ventas; no hay dato publicado de inversión en anuncios ni de su pago con tarjeta. Supuestos propios: 80% de venta online propia (la prensa solo dice 'esencialmente online') = 22,6 M€; anuncios al 10%, suelo del rango 10-20% del encargo = 2,3 M€. No se cuentan fabricación, tiendas, nóminas ni logística. Riesgo común: si Meta/Google facturan a crédito o paga una agencia, esa parte no pasa por tarjeta (sin dato público).",
+    "senales": "Cifra 2024 de prensa (28,3 M€; ebitda 5,8 M€), coherente con las ~272 crore de rupias del año fiscal 2025 del folleto de Lenskart. Otro medio (Merca2) dice 'más de 30 M€' en 2024: se usa la menor. Prevé 15 aperturas hasta marzo de 2027, lo que baja el peso online. No hay cifra de 2025. Aviso: con Lenskart en el capital, la tesorería puede decidirse fuera de España. QC 24-12: 28,3 M€ (2024) y ebitda 5,8 M€ confirmados en prensa, y que Stellio Ventures es la sociedad de Meller; el NIF no se pudo recomprobar.",
     "web": "https://mellerbrand.com",
     "fuentes": "https://marketing4ecommerce.net/lenskart-compra-optica-meller/ ; https://www.modaes.com/empresas/meller-vende-el-80-de-su-capital-al-grupo-indio-lenskart-por-40-millones-de-euros ; https://infonif.economia3.com/ficha-empresa/stellio-ventures-sl ; https://www.merca2.es/2026/06/08/meller-duplica-tiendas-fisicas-europa-2392731/ ; https://yourstory.com/2025/07/lenskart-ipo-acquire-stake-spain-meller-brand",
-    "confianza": "media"
+    "confianza": "baja"
   },
   {
     "pais": "ES",
@@ -29,8 +29,8 @@
     "gasto_tarjeta_estimado_meur": 1.6,
     "tipo_gasto": "Ads (captación de suscriptores) + software",
     "que_venderle": "Tarjeta cashback para anuncios, virtuales por campaña y gestión de gastos del equipo",
-    "logica_estimacion": "Supuestos propios: modelo de suscripción vendido por canal propio (se asume ~100% online) = 16,2 M€; anuncios al 10%, suelo del rango del encargo = 1,6 M€. Con un 6% quedaría justo por debajo de 1 M€. No se cuentan ingredientes, cocina, nóminas ni reparto. Riesgo común: si Meta/Google facturan a crédito o paga una agencia, esa parte no pasa por tarjeta (sin dato público).",
-    "senales": "Última cifra anual publicada: 16,2 M€ (2023). En enero de 2025 un directivo hablaba en LinkedIn de ~20 M€ (no es un cierre). Expansión a Alemania anunciada en enero de 2025. No encontré pruebas directas de su inversión en anuncios: comprobar en Meta Ad Library. Sin sociedad ni NIF localizados.",
+    "logica_estimacion": "AVISO QC: supera 1 M€ solo por un supuesto propio de % de publicidad sobre ventas; no hay dato publicado de inversión en anuncios ni de su pago con tarjeta. Supuestos propios: modelo de suscripción vendido por canal propio (se asume ~100% online) = 16,2 M€; anuncios al 10%, suelo del rango del encargo = 1,6 M€. Con un 6% quedaría justo por debajo de 1 M€. No se cuentan ingredientes, cocina, nóminas ni reparto. Riesgo común: si Meta/Google facturan a crédito o paga una agencia, esa parte no pasa por tarjeta (sin dato público).",
+    "senales": "Última cifra anual publicada: 16,2 M€ (2023). En enero de 2025 un directivo hablaba en LinkedIn de ~20 M€ (no es un cierre). Expansión a Alemania anunciada en enero de 2025. No encontré pruebas directas de su inversión en anuncios: comprobar en Meta Ad Library. Sin sociedad ni NIF localizados. QC 24-12: nuevas búsquedas sin razón social ni NIF. Antes de cargar en CRM, mirar el aviso legal de wetaca.com.",
     "web": "https://wetaca.com",
     "fuentes": "https://elreferente.es/startups/wetaca-consolida-su-modelo-de-suscripcion-de-tapers-y-factura-162-millones-de-euros-en-2023/ ; https://marketing4ecommerce.net/wetaca-alemania-su-expansion-internacional/",
     "confianza": "baja"
@@ -47,10 +47,10 @@
     "gasto_tarjeta_estimado_meur": 1.1,
     "tipo_gasto": "Ads (Meta, Shop Campaigns) + Shopify",
     "que_venderle": "Tarjeta cashback para anuncios, virtuales por campaña y país, y cobros/pagos en divisa por la exportación",
-    "logica_estimacion": "Supuestos propios: ~100% de venta online propia (aún estudia entrar en tienda física) = 22 M€; anuncios al 5% por ser multimarca con menos margen que una marca propia = 1,1 M€. Va justo sobre el mínimo: con un 4% no llega. No se cuenta la compra de palas y ropa a proveedores. Riesgo común: si Meta/Google facturan a crédito o paga una agencia, esa parte no pasa por tarjeta (sin dato público).",
-    "senales": "Prensa: cerró 2025 cerca de 22 M€ y prevé 26-27 M€ en 2026. Shopify confirma que usa campañas de Meta y prueba Shop Campaigns. Dato contradictorio de 2024: el +33% implica ~16,5 M€, pero en Padel Addict se habla de ~20 M€. El aviso legal da a Floorball Shop Spain SL como titular; no se ha comprobado que toda la cifra se registre en esa sociedad.",
+    "logica_estimacion": "AVISO QC: supera 1 M€ solo por un supuesto propio de % de publicidad sobre ventas; no hay dato publicado de inversión en anuncios ni de su pago con tarjeta. Supuestos propios: ~100% de venta online propia (aún estudia entrar en tienda física) = 22 M€; anuncios al 5% por ser multimarca con menos margen que una marca propia = 1,1 M€. Va justo sobre el mínimo: con un 4% no llega. No se cuenta la compra de palas y ropa a proveedores. Riesgo común: si Meta/Google facturan a crédito o paga una agencia, esa parte no pasa por tarjeta (sin dato público).",
+    "senales": "Prensa: cerró 2025 cerca de 22 M€ y prevé 26-27 M€ en 2026. Shopify confirma que usa campañas de Meta y prueba Shop Campaigns. Dato contradictorio de 2024: el +33% implica ~16,5 M€, pero en Padel Addict se habla de ~20 M€. El aviso legal da a Floorball Shop Spain SL como titular; no se ha comprobado que toda la cifra se registre en esa sociedad. QC 24-12: el aviso legal confirma FLOORBALL SHOP SPAIN SL, CIF B87593513 (El Escorial), como titular de la web. Sin cifra registral de la sociedad. Emprendedores da 16,5 M€ en 2024 y 22 M€ como previsión de 2025: confirmar el cierre (FashionUnited, sept. 2026, apunta a 26 M€).",
     "web": "https://padelproshop.com",
-    "fuentes": "https://emprendedores.es/casos-de-exito/PadelPROShop/ ; https://padelproshop.com/policies/legal-notice ; https://www.shopify.com/case-studies/padel-pro-shop ; https://www.padeladdict.com/entrevista-dioni-ugalde-padelproshop/",
+    "fuentes": "https://emprendedores.es/casos-de-exito/PadelPROShop/ ; https://padelproshop.com/policies/legal-notice ; https://www.shopify.com/case-studies/padel-pro-shop ; https://www.padeladdict.com/entrevista-dioni-ugalde-padelproshop/ ; https://fashionunited.es/noticias/empresas/padelproshop-estrena-instalaciones-en-madrid-y-apunta-a-los-26-millones-de-euros-de-facturacion-mientras-explora-su-entrada-en-el-canal-fisico/2026092450748",
     "confianza": "baja"
   }
 ]

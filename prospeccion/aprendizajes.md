@@ -15,3 +15,7 @@ Añade aquí, con fecha, lo que funciona y lo que no. Los agentes lo leen en cad
 - 2026-12-23 — (agente) Antes de descartar por tamaño, distinguir ventas brutas (prensa) de cifra contable: Hellotickets declara 120 M€ brutos y factura 21,7 M€.
 - 2026-12-23 — (agente) Sin acceso a cuentas la calidad se agota: 5 de 7 empresas de hoy no tienen facturación publicada. Con los registros bloqueados, preferir empresas con cifra en prensa sectorial.
 - 2026-12-23 — (agente) Rent-a-car rinde mal: la flota no se paga con tarjeta y combustible/taller puede no llegar a 1 M€.
+- 2026-12-24 — (agente) Los rankings FT1000 y CEPYME500 por provincias publican ingresos por empresa, pero solo sirven con acceso a los artículos: con WebSearch, 20 búsquedas dieron 1 empresa.
+- 2026-12-24 — (agente) En titulares de Modaes faltan comas decimales ("25 millones" puede ser 2,5). No fiarse del enlace.
+- 2026-12-24 — (agente) E-commerce: calcular ads sobre la venta online propia (10% marca propia, 5% multimarca, supuestos). Multimarca de ~25 M€ roza el mínimo.
+- 2026-12-24 — (agente) Encargos del director guardados en `prospeccion/encargos/<fecha>.md`.
