@@ -23,3 +23,4 @@ Añade aquí, con fecha, lo que funciona y lo que no. Los agentes lo leen en cad
 - 2026-12-25 — (agente) Mirar quejas o denuncias publicadas (OCU, prensa) y problemas concursales antes de meter clínicas y captadores de leads: pueden frenar la aprobación.
 - 2026-12-25 — (agente) Gestorías: 11 búsquedas sin volúmenes nuevos. Umbral orientativo: ~18.000 transferencias o ~10.000 matriculaciones al año = 1 M€ en tasas.
 - 2026-12-25 — RESUELTO el bloqueo de red: registros y prensa ya se abren (ver "Red" en CLAUDE.md). Quedan sin efecto las notas anteriores que dicen que WebFetch está bloqueado. El usuario autoriza ampliar dominios si mejora el resultado.
+- 2026-12-25 — (agente) Ritmo que aguanta elEconomista: ranking nacional a ~20 s por página; las fichas dan 429 enseguida. eInforma: 8-12 fichas por tanda. Iberinform: la mejor para NIF y tramo. El campo "Ventas 2.5M" de Empresia no es real.

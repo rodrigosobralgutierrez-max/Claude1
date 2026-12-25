@@ -12,8 +12,8 @@ Antes de empezar lee:
 2. `prospeccion/aprendizajes.md` (lo que funciona y lo que no).
 3. `prospeccion/leads_maestro.csv` y `prospeccion/excluidas.csv` — **no repitas ninguna empresa**.
 
-Fuentes: los registros mercantiles y la prensa del sector se pueden abrir (ver "Red" en `CLAUDE.md`). Parte del ranking
-por CNAE de elEconomista, abre la ficha de cada candidata y usa WebSearch solo para lo que falte.
+Fuentes: los registros mercantiles y la prensa del sector se pueden abrir (ver "Red" en `CLAUDE.md`). Parte de
+`python3 scripts/acotar_facturacion.py sector <CNAE>` (empresas en rango y no trabajadas), abre la ficha de cada candidata y usa WebSearch solo para lo que falte.
 
 Método:
 1. Mapea el universo de la vertical: rankings sectoriales, asociaciones (ACAVE, CEAV, APAVT, AGA, ANEVAR...),

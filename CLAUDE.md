@@ -48,3 +48,10 @@ Marketing4eCommerce y Turespaña. Abrirlos con WebFetch o curl y verificar NIF y
 - elEconomista limita el ritmo (429): 3-5 s entre peticiones. Ante 429, 403, captcha o muro de pago, usar otra fuente; no saltárselo.
 - Rechazan el acceso automático: Modaes y BTN Europe (usar WebSearch).
 - Si falta un dominio, la sesión principal puede añadirlo con `update_environment`; el usuario lo aprueba en una tarjeta.
+
+## Tabla de empresas por tamaño (fuente nº 1 para España)
+`prospeccion/fuentes/ranking_nacional_2025.csv`: casi todas las sociedades españolas de ~17 a 35 M€ con su CNAE (faltan
+puestos 8.100-8.400 y de 14.000 a ~16.500, es decir 15-17 M€). Usar `scripts/acotar_facturacion.py`:
+- `sector 7911 8230 ...` → sociedades de esos CNAE en rango y aún no trabajadas. **Empezar siempre por aquí.**
+- `buscar "NOMBRE"` → puesto y horquilla de ventas 2025. `aplicar` → actualiza maestro, lotes y reserva (ejecutarlo antes del Excel).
+La horquilla se deduce de las vecinas con cifra publicada; indicarlo así, y dar `facturacion_objetivo_meur` con año 2025.
