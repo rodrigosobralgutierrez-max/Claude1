@@ -1,0 +1,38 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Depilación láser (cadena propia)",
+    "empresa_objetivo": "DEPILACIO LASER PROFESSIONAL, S.L. (marca Elha Laser Center)",
+    "nif": "B55257430",
+    "facturacion_objetivo_meur": 28.3,
+    "anio_facturacion": 2025,
+    "matriz_grupo": "EUROPEAN BEAUTY INVESTMENTS, S.L. (socio único; grupo Elha + Láserum, con Adapta Capital)",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 1.4,
+    "tipo_gasto": "Ads (Google, Meta, TikTok) + software",
+    "que_venderle": "Tarjeta cashback para anuncios y virtuales por ciudad o campaña; tarjetas de gasto para los centros",
+    "logica_estimacion": "Supuesto propio, no dato: anuncios digitales pagados por la sociedad al 5% de 28,3 M€ = 1,4 M€. Se usa el 5% y no el 8-15% del encargo porque no se ha encontrado su inversión publicitaria. El mínimo de 1 M€ exige un 3,5% de las ventas. No se cuentan nóminas, alquileres, láseres ni publicidad exterior. Riesgo común: si Meta/Google facturan a crédito o paga una agencia, esa parte no pasa por tarjeta (sin dato público).",
+    "senales": "Cadena propia: la empresa dice que todos sus centros son propios, sin franquicias (120 en España según una nota; otras fuentes dan más), así que los anuncios no se reparten con franquiciados. Ventas del ranking de elEconomista: 28.265.364 € en la lista de posiciones 2025 y 25.393.339 € en 2024 (n.º 1 del CNAE 9622). La cifra 2025 sale de un agregador: confirmar en cuentas depositadas. Coherente con la previsión de la marca de más de 30 M en 2025 (el titular dice euros y el texto dólares). Vínculo marca-sociedad: la ficha de OCU de Elha Laser Center nombra a esta sociedad. Aviso: alianza con Láserum en enero de 2026 (más de 430 centros, objetivo conjunto de 100 M€ en dos años); preguntar si la tesorería se ha centralizado en la matriz. Reclamaciones: se vio una publicada en OCU (enero de 2025), marcada como resuelta; no se hallaron sanciones. Control 25-12: la cifra de 28.265.364 € vuelve a aparecer en la lista 2025 del sector 9622; la ficha propia de la sociedad solo se ha visto con ventas de 2024 (25.393.339 €).",
+    "web": "no verificada",
+    "fuentes": "https://ranking-empresas.eleconomista.es/sector-9622.html ; https://ranking-empresas.eleconomista.es/DEPILACIO-LASER-PROFESSIONAL.html ; https://infonif.economia3.com/ficha-empresa/depilacio-laser-professional-sl ; https://www.eleconomista.es/salud-bienestar/noticias/13654806/11/25/elha-laser-cerrrara-el-ano-con-mas-de-30-millones-de-euros-en-ingresos.html ; https://capital-riesgo.es/es/articles/elha-participada-por-adapta-capital-y-l-serum-se-unen-para-crear-un-gigante-de-la-depilaci-n-l-ser/ ; https://www.ocu.org/reclamar/lista-reclamaciones-publicas/no-garantia-del-servicio/f2658648cbd446908a",
+    "confianza": "baja"
+  },
+  {
+    "pais": "ES",
+    "vertical": "Ortodoncia invisible (cadena propia)",
+    "empresa_objetivo": "SMILE2IMPRESS, S.L. (marca Impress)",
+    "nif": "B67402032",
+    "facturacion_objetivo_meur": 31.2,
+    "anio_facturacion": null,
+    "matriz_grupo": "Grupo Impress (sociedad matriz no verificada; puede ser la propia Smile2Impress)",
+    "facturacion_grupo_meur": 103,
+    "gasto_tarjeta_estimado_meur": 1.6,
+    "tipo_gasto": "Ads (Google, Meta) + software",
+    "que_venderle": "Tarjeta cashback para anuncios, virtuales por país y campaña, y multidivisa (el grupo opera en 10 países)",
+    "logica_estimacion": "Supuesto propio, no dato: anuncios digitales pagados por la sociedad al 5% de 31,2 M€ = 1,6 M€. El mínimo de 1 M€ exige un 3,2% de las ventas. Si parte de esas ventas son servicios a filiales, la base baja; si centraliza los anuncios del grupo, sube. No se cuentan nóminas, alineadores, alquileres ni aparatología. Riesgo común: si Meta/Google facturan a crédito o paga una agencia, esa parte no pasa por tarjeta (sin dato público).",
+    "senales": "AVISO CUMPLIMIENTO: la OCU comunicó el 01-08-2025 que la denunciaba ante la Agencia Catalana de Consumo (45 consultas y reclamaciones); resolución no encontrada. Cifra individual: 31.171.832 € en el ranking de elEconomista, sin ejercicio indicado; probablemente 2024, porque el ranking pide cierres entre julio de 2024 y junio de 2025. Una segunda búsqueda no volvió a mostrarla: confirmar en cuentas. Grupo: 103 M€ en 2025 (prensa), más de 110 clínicas, 22 en España. Una pieza antigua de CIO describe el marketing digital como base de su captación. Solvencia: ebitda positivo pero aún sin beneficio neto según la prensa; resultado individual negativo en 2023; préstamo de 40 M€ del BEI y ronda de unos 110 M€. Compró DrSmile. OCU publica reclamaciones de usuarios en las fichas de Impress y DrSmile; son quejas, no hechos probados. Marca conocida: comprobar en el CRM. Control 25-12: la cifra de 31.171.832 € se ha vuelto a ver en listados de elEconomista (puesto 8 del CNAE 8623), aunque la ficha propia no la muestra e indica que no está en el ranking nacional. El ejercicio sigue sin confirmar: Infonif señala 2023 como últimas cuentas presentadas, así que no se puede asegurar que sea de 2024. Iberinform publica un tramo de 30-60 M€, coherente con la cifra.",
+    "web": "https://smile2impress.com",
+    "fuentes": "https://ranking-empresas.eleconomista.es/SMILE2IMPRESS.html ; https://infonif.economia3.com/ficha-empresa/smile2impress-sl ; https://www.alimarket.es/sanidad/noticia/426088/impress-preve-sumar-15-clinicas-propias-este-ano--cinco-de-ellas-en-espana ; https://emprendedores.es/casos-de-exito/impress-firma-un-prestamo-de-40-millones-con-el-bei-para-impulsar-su-expansion-y-su-ia/ ; https://www.cio.com/article/2067864/impress-sonrisas-perfectas-gracias-a-la-tecnologia.html ; https://www.ocu.org/reclamar/empresas/smile2impress/79380f53111643e78d; https://ranking-empresas.eleconomista.es/CLINICA-BAVIERA.html ; https://www.iberinform.es/empresa/8353900/smile2impress ; https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/smile2impress010825",
+    "confianza": "baja"
+  }
+]

@@ -44,5 +44,5 @@ www.einforma.com, www.infocif.es, www.empresia.es, librebor.me, www.axesor.es, i
 www.eleconomista.es, ranking-empresas.eleconomista.es, empresite.eleconomista.es, www.boe.es, www.racius.com,
 www.einforma.pt, www.portugalio.com, www.hosteltur.com, www.preferente.com, www.publituris.pt,
 www.expansion.com, cincodias.elpais.com, www.facebook.com (Ad Library), adstransparency.google.com,
-conocimiento.tourspain.es, alicanteplaza.es, marketing4ecommerce.net, www.modaes.com, rankings.statista.com
+www.businesstravelnewseurope.com, www.bmegrowth.es, conocimiento.tourspain.es, alicanteplaza.es, marketing4ecommerce.net, www.modaes.com, rankings.statista.com
 Si no están permitidos, los agentes trabajan solo con WebSearch y marcan como "no verificado" lo que no confirmen.

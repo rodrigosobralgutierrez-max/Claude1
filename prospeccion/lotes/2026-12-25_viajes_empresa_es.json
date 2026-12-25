@@ -1,0 +1,38 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Paquetes online de hotel con forfait o entrada a parque",
+    "empresa_objetivo": "VIATGES ESTIBER, S.A. (marca Estiber.com)",
+    "nif": "A58220468",
+    "facturacion_objetivo_meur": null,
+    "anio_facturacion": null,
+    "matriz_grupo": "",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 1.7,
+    "tipo_gasto": "Travel (hoteles, apartamentos, forfaits, parques) + Ads",
+    "que_venderle": "Tarjetas virtuales por reserva para hoteles y forfaits, con cashback; tarjeta aparte para Google/Meta; pagos a proveedores de Andorra y Francia",
+    "logica_estimacion": "Facturación exacta NO encontrada (campo vacío). Iberinform publica un tramo de 15-30 M€. Horquilla inferida por puesto, no publicada para esta sociedad: Melisur, por debajo en el mismo ranking (puesto nacional 14.757), vendió 19,66 M€ en 2024, y Hello Ticket, por encima (13.521), 21,68 M€. Estiber está en el 13.900 con datos de 2024, así que rondaría 20-21 M€. Cálculo sobre 19,66 M€: 85% coste de proveedores = 16,7 M€; solo 8% con tarjeta = 1,3 M€; anuncios 2% de ventas = 0,4 M€. Total 1,7 M€. Los tres porcentajes son hipótesis propias. No cuenta hoteles y estaciones a crédito o por transferencia. Al vender paquetes de ocio al particular, los proveedores los paga la agencia, no el cliente.",
+    "senales": "Vende alojamiento + forfait en una sola reserva (Andorra, Alpes, Pirineos, Sierra Nevada), más parques y aventura; esquí escolar y grupos. Puesto 89 del CNAE 7911 en 2024. Avisos: negocio estacional; propietario no localizado; otros directorios dan tramos incompatibles (infoempresa 2-10 M€). Preguntar cómo pagan hoteles y estaciones. Control 25-12: cifra exacta de 2024 no encontrada; según la versión de la página, el puesto nacional es 13.900 o 14.025.",
+    "web": "https://www.estiber.com",
+    "fuentes": "https://www.iberinform.es/empresa/410508/viatges-estiber ; https://ranking-empresas.eleconomista.es/VIATGES-ESTIBER.html ; https://empresite.eleconomista.es/VIATGES-ESTIBER.html ; https://ranking-empresas.eleconomista.es/MELISUR.html ; https://ranking-empresas.eleconomista.es/HELLO-TICKET.html ; https://www.estiber.com/es_ES/ofertas-hotel-mas-forfait",
+    "confianza": "baja"
+  },
+  {
+    "pais": "ES",
+    "vertical": "Agencia de viajes de empresa + eventos e incentivos",
+    "empresa_objetivo": "HATTON EVENTS, S.L. (marca Hatton / Hatton Events & Travels)",
+    "nif": "B86181088",
+    "facturacion_objetivo_meur": null,
+    "anio_facturacion": null,
+    "matriz_grupo": "",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 1.6,
+    "tipo_gasto": "Travel (hoteles, restauración, traslados, tren, espacios de eventos e incentivos)",
+    "que_venderle": "Tarjetas virtuales por evento o cliente con cashback, tarjetas físicas con límite para el equipo en destino y cuenta multidivisa para incentivos fuera de la zona euro",
+    "logica_estimacion": "Facturación exacta NO encontrada (campo vacío). Iberinform publica un tramo de 15-30 M€. Horquilla inferida por puesto, no publicada para esta sociedad: Melisur, por debajo en el mismo ranking (puesto nacional 14.757), vendió 19,66 M€ en 2024, y Hello Ticket, por encima (13.521), 21,68 M€. Hatton está en el 14.016. En el listado sectorial más reciente va justo detrás de Melisur (21,997 M€). Cálculo sobre 19,66 M€: 80% coste de proveedores = 15,7 M€; 10% con tarjeta de la agencia = 1,6 M€. Porcentajes: hipótesis propias. No cuenta avión por BSP, hoteles a crédito ni cargos a la tarjeta del cliente. En viajes de empresa el cargo puede ir a la tarjeta del cliente: si ocurre en la mayoría, solo quedaría la parte de eventos y podría no llegar a 1 M€.",
+    "senales": "Hosteltur la describe como grupo madrileño especializado en viajes corporativos; lanzó la marca de lujo NTTS tras integrar Los Viajes de Sofía. eInforma: ventas +5,47% en el último año, 19 empleados, ampliación de objeto social el 25/06/2026. Vínculo marca-sociedad: el CEO citado por Hosteltur (Carlos Jiménez) coincide con el administrador único inscrito; confirmar en el aviso legal. Otros directorios dan tramos menores (infoempresa 2-10 M€). Control 25-12: cifra exacta de 2024 no encontrada; el puesto sectorial varía según la versión de la página (87, 88 o 106).",
+    "web": "no verificado",
+    "fuentes": "https://www.iberinform.es/empresa/5327441/hatton-events ; https://www.einforma.com/informacion-empresa/hatton-events ; https://empresite.eleconomista.es/HATTON-EVENTS.html ; https://ranking-empresas.eleconomista.es/sector-7911.html ; https://ranking-empresas.eleconomista.es/MELISUR.html ; https://ranking-empresas.eleconomista.es/HELLO-TICKET.html ; https://www.hosteltur.com/176981_agencias-nace-en-madrid-una-nueva-marca-de-viajes-de-lujo-personalizados.html",
+    "confianza": "baja"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Agencia digital que compra los anuncios de sus clientes",
+    "empresa_objetivo": "REDEGAL, S.A.",
+    "nif": "A32318354",
+    "facturacion_objetivo_meur": 16.83,
+    "anio_facturacion": 2025,
+    "matriz_grupo": "Es la cabecera cotizada de su grupo (BME Growth), con filial en México",
+    "facturacion_grupo_meur": 16.83,
+    "gasto_tarjeta_estimado_meur": 2.4,
+    "tipo_gasto": "Ads (Google, Meta) por cuenta de clientes",
+    "que_venderle": "Tarjeta cashback para la compra de anuncios, con una virtual por cliente o campaña. Argumento: hoy traslada los medios al cliente sin margen, así que el cashback sería margen nuevo.",
+    "logica_estimacion": "Los medios los paga la agencia y los traslada al cliente sin recargo (informe Lighthouse, mayo de 2026). Compra de publicidad en 2025: unos 9,5 M€, estimación de Lighthouse, coherente con 9,86 M€ de aprovisionamientos. SUPUESTO PROPIO: 25% pagado o pagable con tarjeta = 2,4 M€. El mínimo de 1 M€ se alcanza con un 10,5%. No hay dato público del medio de pago: si Google y Meta facturan a mes vencido por transferencia, la cifra puede ser mucho menor. No se cuentan software, viajes ni nóminas.",
+    "senales": "Cifra contable CONSOLIDADA 2025: 16.834.046 € (+22,4%). La individual de 2025 no se ha encontrado; en el primer semestre de 2026 la sociedad individual ingresó 8,84 M€ frente a 8,94 M€ del grupo, así que casi todo pasa por ella. Los 4 mayores proveedores fueron el 75% de los aprovisionamientos en 2024 (Google, Meta y similares). RIESGO: pérdida neta de 0,79 M€ en 2025, deuda financiera neta de 2,6 M€ (0,5 en 2024) y patrimonio neto consolidado negativo; el individual es positivo (2,6 M€). Hubo ampliaciones de capital posteriores. NIF (control 25-12): Iberinform da A32318354 para REDEGAL, S.A. (Ourense), coincidente con avisos de BME según el resumen de búsqueda; Redegal, S.L. se transformó en S.A. en 2023 (BORME). El B70160296 recogido antes como del documento de acceso de 2024 no se ha podido reencontrar.",
+    "web": "https://www.redegal.com",
+    "fuentes": "https://www.redegal.com/wp-content/uploads/2026/04/Informe-de-Resultados-2025.pdf ; https://www.bolsasymercados.es/dam/descargas/analisis/lighthouse/2026/05/05857-analysis-20260526-redegal-en.pdf ; https://forbes.es/?p=915351 ; https://www.redegal.com/wp-content/uploads/2026/10/OtraInfRelevante_2026_10_05857_OtraInfRelev_20261030.pdf ; https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/redegal-aumenta-su-cifra-de-negocio-un-185-hasta-n-939829 ; https://bolsasymercados.es/MTF_Equity/bme-scaleup/docs/documentos\\Otros\\2024\\10\\REDEG_Folleto_20241017.pdf (todas leídas solo en resumen de WebSearch); https://www.iberinform.es/empresa/1264261/redegal",
+    "confianza": "media"
+  }
+]
