@@ -22,3 +22,4 @@ Añade aquí, con fecha, lo que funciona y lo que no. Los agentes lo leen en cad
 - 2026-12-25 — (agente) MÉTODO: WebSearch con allowed_domains ranking-empresas.eleconomista.es y los listados sector-<CNAE>.html muestra nombres y algunas cifras aunque WebFetch esté bloqueado. En CNAE 7911 el rango 15-35 M€ cae hacia los puestos 60-110. Mezcla años.
 - 2026-12-25 — (agente) Mirar quejas o denuncias publicadas (OCU, prensa) y problemas concursales antes de meter clínicas y captadores de leads: pueden frenar la aprobación.
 - 2026-12-25 — (agente) Gestorías: 11 búsquedas sin volúmenes nuevos. Umbral orientativo: ~18.000 transferencias o ~10.000 matriculaciones al año = 1 M€ en tasas.
+- 2026-12-25 — RESUELTO el bloqueo de red: registros y prensa ya se abren (ver "Red" en CLAUDE.md). Quedan sin efecto las notas anteriores que dicen que WebFetch está bloqueado. El usuario autoriza ampliar dominios si mejora el resultado.

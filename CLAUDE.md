@@ -39,10 +39,12 @@ junto con `prospeccion/BRIEF_PROSPECTOR.md` (ICP detallado y formato de datos).
 - Aprendizaje: cuando el usuario diga qué funciona o no (sectores, empresas cerradas, rechazos), anotarlo en
   `prospeccion/aprendizajes.md` y en `prospeccion/verticales.md`.
 
-## Red: dominios a permitir en el entorno (para verificar cuentas y razones sociales)
-www.einforma.com, www.infocif.es, www.empresia.es, librebor.me, www.axesor.es, infonif.economia3.com,
-www.eleconomista.es, ranking-empresas.eleconomista.es, empresite.eleconomista.es, www.boe.es, www.racius.com,
-www.einforma.pt, www.portugalio.com, www.hosteltur.com, www.preferente.com, www.publituris.pt,
-www.expansion.com, cincodias.elpais.com, www.facebook.com (Ad Library), adstransparency.google.com,
-www.businesstravelnewseurope.com, www.bmegrowth.es, conocimiento.tourspain.es, alicanteplaza.es, marketing4ecommerce.net, www.modaes.com, rankings.statista.com
-Si no están permitidos, los agentes trabajan solo con WebSearch y marcan como "no verificado" lo que no confirmen.
+## Red: acceso a registros y prensa (activo desde el 25-12-2026)
+El entorno permite: elEconomista (ranking y empresite), eInforma (ES y PT), Infonif, Infocif, Iberinform, Infoempresa,
+Empresia, Libre BORME, Axesor, Racius, BOE, BME Growth, Hosteltur, Preferente, Publituris, Alicante Plaza,
+Marketing4eCommerce y Turespaña. Abrirlos con WebFetch o curl y verificar NIF y facturación en la ficha, no en extractos.
+- Mejor fuente: `https://ranking-empresas.eleconomista.es/sector-<CNAE>.html` lista las sociedades por ventas.
+  Las listas ya bajadas están en `prospeccion/fuentes/`.
+- elEconomista limita el ritmo (429): 3-5 s entre peticiones. Ante 429, 403, captcha o muro de pago, usar otra fuente; no saltárselo.
+- Rechazan el acceso automático: Modaes y BTN Europe (usar WebSearch).
+- Si falta un dominio, la sesión principal puede añadirlo con `update_environment`; el usuario lo aprueba en una tarjeta.
