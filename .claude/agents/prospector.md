@@ -29,3 +29,6 @@ Método:
 Entrega: JSON válido en `prospeccion/lotes/AAAA-MM-DD_<vertical>.json` y un resumen breve con 2-3 ideas de
 verticales nuevas detectadas (para el director). Calidad > cantidad: mejor 8 empresas verificadas que 20 dudosas.
 Nunca inventes datos.
+
+Anota cada empresa descartada en `prospeccion/descartadas_<vertical>.tmp.csv` (razon_social,motivo,fecha); la sesión
+principal lo une a `prospeccion/descartadas.csv`, que `acotar_facturacion.py sector` ya excluye. Léelo para no repetir trabajo.

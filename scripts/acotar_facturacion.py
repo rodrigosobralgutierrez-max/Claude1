@@ -60,7 +60,7 @@ def main():
     lotes = {f: json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(BASE, "lotes", "*.json"))}
     if modo == "sector":
         vistos = {norm(r.get("empresa_objetivo") or r.get("razon_social")) for g in
-                  [maestro, leer_csv(EXCLUIDAS), *reservas.values()] for r in g}
+                  [maestro, leer_csv(EXCLUIDAS), leer_csv(os.path.join(BASE, "descartadas.csv")), *reservas.values()] for r in g}
         for e in T:
             if e["cnae"] in args and 15 <= e["min"] and e["max"] <= 35.5 and norm(e["razon_social"]) not in vistos:
                 print(e["cnae"], e["puesto"], e["razon_social"], e["provincia"], texto(e), sep=" | ")
