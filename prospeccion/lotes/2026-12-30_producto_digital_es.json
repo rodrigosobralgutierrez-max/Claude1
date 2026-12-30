@@ -1,0 +1,20 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Captación online para ópticas",
+    "empresa_objetivo": "SUPERVISTA OPTICS SOCIEDAD LIMITADA.",
+    "nif": "B73833758",
+    "facturacion_objetivo_meur": 32.3,
+    "anio_facturacion": "2025",
+    "matriz_grupo": "SUPERVISTA AG (Alemania); el encargo recoge que era socio único en 2017 y la web de gafas.es se presenta como su filial",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 1.3,
+    "tipo_gasto": "Ads (Google, Meta, Microsoft)",
+    "que_venderle": "Tarjetas virtuales por canal y campaña con cashback en anuncios, con límites por equipo; cuenta en euros para pagos con la matriz alemana.",
+    "logica_estimacion": "Presupuesto de anuncios de 3-5 M€ al año para España e Italia según un perfil profesional público (autodeclarado, sin verificar). Punto medio 4 M€ x 65% España = 2,6 M€; 50% con tarjeta = 1,3 M€. Contraste: 2,6 M€ es el 8% de las ventas. Con el extremo bajo (3 M€) saldría 1,0 M€. Porcentajes: supuestos propios; forma de pago sin confirmar. Si paga la matriz alemana, el gasto de esta sociedad sería mucho menor.",
+    "senales": "[Ranking 2025] Ventas 2025: 32.30 M€ publicados, puesto 7766 de elEconomista. Dato anterior: 32.3 M€ (2025). Facturación 2025 PUBLICADA en el ranking nacional de elEconomista: 32,30 M€ (puesto 7766). Oferta de empleo de responsable de marketing de pago en Madrid para gafas.es: define la estrategia en España y gestiona presupuestos en Google Ads, Meta Ads y Microsoft Ads (leída en resumen de búsqueda). Las condiciones de venta de gafas.es identifican como vendedora a SuperVista Optics, S.L.U. Modelo: capta clientes por internet y vende en ópticas propias o asociadas, no a distancia. PREGUNTA CLAVE: si Google y Meta facturan a la sociedad española o a SuperVista AG. Sin quejas relevantes localizadas en la búsqueda hecha. [QC 30-12] NIF y socio único SUPERVISTA AG confirmados en Infonif/BORME (2017). El perfil del que sale el presupuesto de 3-5 M€ sitúa el puesto en SuperVista AG (la matriz), no en la sociedad española, y con 3 M€ el gasto queda en 0,98 M€: confianza bajada de media a baja.",
+    "web": "https://www.gafas.es",
+    "fuentes": "https://www.growthtalent.org/jobs/performance-marketing/supervista-optics/paid-marketing-leader-supervista-optics ; https://www.twine.net/marta1gh (perfil con el presupuesto) ; https://www.gafas.es/terminos-condiciones ; https://www.gafas.es/partner/sobre-nosotros (los cuatro, en resumen de búsqueda) ; https://infonif.economia3.com/ficha-empresa/supervista-optics-sl ; Tabla prospeccion/fuentes/ranking_nacional_2025.csv (ranking nacional de elEconomista)",
+    "confianza": "baja"
+  }
+]

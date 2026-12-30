@@ -1,0 +1,38 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Venta de entradas online",
+    "empresa_objetivo": "TICKETBIS SOCIEDAD LIMITADA",
+    "nif": "B95630034",
+    "facturacion_objetivo_meur": 34.5,
+    "anio_facturacion": 2025,
+    "matriz_grupo": "DIGITAL FUEL SHI PARTNERS LLC (EE. UU., socio único desde julio de 2026; vinculada a Digital Fuel Capital); Infonif aún muestra como matriz de grupo a TODOENTRADAS SL (B95579827)",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 1.7,
+    "tipo_gasto": "Ads (Google, Meta) y software; compras de entradas de sustitución",
+    "que_venderle": "Tarjetas virtuales por campaña y mercado con cashback; cuenta multidivisa y FX para cobros y pagos internacionales; pagos masivos a vendedores (aparte, no cuenta como tarjeta)",
+    "logica_estimacion": "CÁLCULO: 34,5 M€ x 10% en captación online = 3,45 M€; x 50% pagable con tarjeta = 1,7 M€. No se cuentan los pagos a vendedores de entradas (transferencia). Porcentajes: hipótesis propias, no dato de la empresa. No está comprobado que los anuncios se facturen a esta sociedad.",
+    "senales": "[Ranking 2025] Ventas 34,50 M€, cifra PUBLICADA en elEconomista, puesto 7291. PRUEBA: la web irlandesa de StubHub International indica que desde el 24-04-2024 quien compra o vende contrata con Ticketbis S.L., esté donde esté; su página corporativa da la dirección de Bilbao y el número B95630034. En septiembre de 2026 amplió su objeto social a la explotación de las plataformas tecnológicas. AVISOS: (1) los derechos de la marca StubHub fuera de Reino Unido y Europa: la CMA autorizó en junio de 2025 que viagogo los recuperase, lo que puede reducir ventas; (2) dueño estadounidense: confirmar si finanzas decide en Bilbao; (3) actividad de reventa de entradas, posible revisión de riesgo en la aprobación; (4) parte de las ventas podría ser facturación al grupo; (5) Empresia muestra otro NIF (B95579827): el B95630034 coincide en Infonif y en la web de StubHub. Condiciones de 2026 no leídas: confirmar que Ticketbis sigue siendo la parte contratante. [QC 30-12] NIF confirmado en Infonif; socio único (julio 2026) y nuevo objeto social (septiembre 2026) confirmados en los actos BORME de la ficha. El otro NIF que da Empresia (B95579827) es el de TODOENTRADAS SL. No se ha encontrado ni buscado prueba directa de gasto en anuncios: confirmarlo en la llamada. La web stubhub.es no se ha abierto.",
+    "web": "https://www.stubhub.es",
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/ticketbis-sl ; https://www.empresia.es/empresa/ticketbis/ ; https://stubhub.ie/notifications ; https://stubhub.ie/about-us ; https://www.gov.uk/cma-cases/viagogo-stubhub-merger-inquiry ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
+    "confianza": "baja"
+  },
+  {
+    "pais": "ES",
+    "vertical": "Equipos técnicos desplazados (montaje y puesta en marcha de centrales eléctricas)",
+    "empresa_objetivo": "MONTAJES MECANICOS Y PUESTAS EN MARCHA JR SL",
+    "nif": "B15675507",
+    "facturacion_objetivo_meur": 27.4,
+    "anio_facturacion": 2025,
+    "matriz_grupo": "VOLTAN TECHNICAL SERVICES SL (B42756783; socio único HENKO CAPITAL PARTNERS I FCR)",
+    "facturacion_grupo_meur": 100,
+    "gasto_tarjeta_estimado_meur": 1.4,
+    "tipo_gasto": "Travel (hoteles y pisos para cuadrillas, vuelos, coches de alquiler, dietas de obra)",
+    "que_venderle": "Tarjetas físicas para jefes de obra y virtuales por proyecto y país, con límites; multidivisa para Reino Unido y otros países; control de gastos",
+    "logica_estimacion": "CÁLCULO: 27,4 M€ x 5% en alojamiento, vuelos, coches y manutención = 1,4 M€. Rango prudente 4-6% = 1,1-1,6 M€. No se cuentan nóminas, dietas en nómina ni subcontratas. Porcentajes: hipótesis propias, no dato de la empresa.",
+    "senales": "[Ranking 2025] Ventas entre 27,36 y 27,37 M€ (horquilla DEDUCIDA por su puesto 9116 entre dos empresas con cifra). PRUEBA: su oferta en JOIN de ajustador de turbinas para proyectos internacionales incluye como beneficios alojamiento y compensación de gastos de viaje (visto en resultado de búsqueda; la oferta no se pudo abrir). Otras ofertas propias para Alemania y Reino Unido. Hace montaje y puesta en marcha de ciclos combinados y turbinas. PUERTA DE GRUPO: Voltan ronda los 100 M€ según prensa del sector e incluye Teiga TMI, Aplipem, Garoc y Garaysa. Revergy (en reserva) comparte fondo, Henko. CONFIRMAR: si el alojamiento lo reserva la empresa o una agencia con factura, y si la tesorería está centralizada en Voltan. [QC 30-12] NIF, matriz Voltan y socio único confirmados en Infonif. La cifra de unos 100 M€ de Voltan sale de una nota sobre la compra de Garoc. No consta si la tesorería está centralizada en Voltan ni quién reserva el alojamiento: confianza bajada de media a baja, el 5% es un supuesto sin dato de gasto.",
+    "web": "https://mmypem.com",
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/montajes-mecanicos-y-puestas-en-marcha-jr-sl ; https://join.com/companies/mmypem ; https://www.empresia.es/empresa/voltan-technical-services/ ; https://capital-riesgo.es/en/articles/voltan-backed-by-henko-partners-incorporates-garoc-to-strengthen-its-presence-in-the-energy-sector-and-enter-the-transmission-and-distribution-market/ ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
+    "confianza": "baja"
+  }
+]

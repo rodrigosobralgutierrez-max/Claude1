@@ -1,0 +1,38 @@
+[
+  {
+    "pais": "PT",
+    "vertical": "Agencia de viajes de empresa, eventos y receptivo",
+    "empresa_objetivo": "TQ - TRAVEL QUALITY - VIAGENS E TURISMO, S.A.",
+    "nif": "501313915",
+    "facturacion_objetivo_meur": 19.6,
+    "anio_facturacion": 2024,
+    "matriz_grupo": "",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 1.2,
+    "tipo_gasto": "Travel (hoteles, eventos, incentivos, low cost, transfers)",
+    "que_venderle": "Tarjetas virtuales por evento o cliente con cashback; control de gasto para el equipo que acompaña grupos",
+    "logica_estimacion": "Supuestos propios: se asigna un 35% de ventas a eventos y receptivo (el reparto real no está publicado). 19,6 x 35% = 6,9 M€, x 88% coste x 10% tarjeta = 0,60 M€. Resto 12,7 M€ x 88% x 5% = 0,56 M€. Total ~1,2 M€. Roza el mínimo: si eventos pesa menos del 15%, baja de 1 M€. No hay prueba publicada de que pague con tarjeta: primera pregunta de la llamada.",
+    "senales": "Departamentos propios de congresos e incentivos y de receptivo (desde 2008, B2B); sus condiciones generales la nombran responsable de la ejecución de todo el viaje, es decir, organiza en nombre propio. Negocia ella con aerolíneas, hoteles y alquiler de coches. Ventas 15,06 / 18,55 / 19,60 M€ en 2022/2023/2024; 32 empleados. Muchos contratos públicos en 2022-2023: esa parte puede ser sobre todo billete de avión. La antigua TQ - Travel Quality DMC, Lda (508479738) figura como fusionada: no llamar a esa. [QC 30-12] NIPC confirmado en Racius y 19,60 M€ en la tabla de Turespaña.",
+    "web": "https://www.tqviagens.com/",
+    "fuentes": "https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf ; https://www.racius.com/tq-travel-quality-viagens-e-turismo-s-a-2/ ; https://www.tqviagens.com/mice/ ; https://www.tqviagens.com/en/dmc/ ; https://www.tqviagens.com/en/general-conditions-for-travel-arrangements/",
+    "confianza": "baja"
+  },
+  {
+    "pais": "PT",
+    "vertical": "Agencia de viajes de empresa, deporte y grupos",
+    "empresa_objetivo": "ATLÂNTIDA - VIAGENS E TURISMO, S.A. (marca Atlântida WTA)",
+    "nif": "502607971",
+    "facturacion_objetivo_meur": 17.93,
+    "anio_facturacion": 2024,
+    "matriz_grupo": "",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 1.2,
+    "tipo_gasto": "Travel (hoteles, equipos deportivos, grupos, low cost, receptivo)",
+    "que_venderle": "Tarjetas virtuales por equipo, grupo o evento con cashback; tarjetas para acompañantes de grupos",
+    "logica_estimacion": "Supuestos propios sobre 17,93 M€: 50% corporativo (dato declarado) = 9,0 M€ x 88% coste x 5% tarjeta = 0,39 M€; 50% deporte, grupos, ocio y receptivo = 9,0 M€ x 88% x 10% = 0,79 M€. Total ~1,2 M€. Roza el mínimo. No hay prueba publicada de que pague con tarjeta: primera pregunta de la llamada.",
+    "senales": "El director general, Ricardo Caixinha, dijo a Publituris (mayo de 2026) que el segmento corporativo es el 50% del negocio, que el deporte es el segundo y los grupos el tercero, y que el receptivo crecerá. Aviso de tamaño: en la misma entrevista declara un volumen superior a 40 M€, frente a 17,93 M€ en cuentas de 2024; puede ser volumen bruto o incluir Angola (la marca opera allí), sin confirmar. Preguntarlo antes de presentar la operación. Ventas 19,70 / 16,20 / 17,93 M€ en 2022/2023/2024. Hermana pequeña: ATLÂNTIDA DMC, UNIPESSOAL LDA (NIPC 518091023, Azores, creada en 2024). Accionista final no identificado. [QC 30-12] NIPC confirmado en Racius y 17,93 M€ en la tabla de Turespaña. La entrevista de Publituris (releída) da 'más de 40 millones' de volumen de negocio y dice que unos 90 empleados se reparten a partes iguales entre Portugal y Angola, con tesorerías separadas: la diferencia probablemente sea la actividad de Angola (inferencia, sin confirmar).",
+    "web": "https://www.atlantidawtaviagens.com/",
+    "fuentes": "https://conocimiento.tourspain.es/export/sites/conocimiento/.content/Informes/estructura-sector-turistico/2026/21-portugal-estructura-sector-turistico-2026.pdf ; https://www.racius.com/atlantida-viagens-e-turismo-s-a/ ; https://www.racius.com/atlantida-dmc-unipessoal-lda/ ; https://publituris.pt/2026/05/12/atlantida-wta-ja-e-mais-do-que-uma-agencia-de-viagens-corporate",
+    "confianza": "baja"
+  }
+]
