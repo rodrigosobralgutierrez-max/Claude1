@@ -78,7 +78,56 @@ def claves(row):
     return ks
 
 
-def escribir_xlsx(rows, path, titulo):
+def por_confirmar(maestro):
+    """Reserva en rango (15-35,5 M€) y con ~0,9 M€ o más, a falta de un dato que se resuelve con una llamada."""
+    vistos = set()
+    for r in maestro + leer_csv(EXCLUIDAS) + leer_csv(os.path.join(BASE, "descartadas.csv")):
+        vistos |= claves(r)
+    out = []
+    for path in sorted(glob.glob(os.path.join(BASE, "reserva", "*.json")), reverse=True):
+        with open(path, encoding="utf-8") as f:
+            for r in json.load(f):
+                ks = claves(r)
+                if "no verificad" in r["empresa_objetivo"].lower():
+                    continue
+                if ks & vistos or num(r.get("gasto_tarjeta_estimado_meur")) < 0.9:
+                    continue
+                if not 15 <= num(r.get("facturacion_objetivo_meur")) <= 35.5:
+                    continue
+                vistos |= ks
+                out.append(r)
+    return sorted(out, key=lambda r: -num(r.get("gasto_tarjeta_estimado_meur")))
+
+
+def pregunta(r):
+    if str(r.get("tipo_gasto", "")).lower().lstrip().startswith(("ads", "nube", "software", "saas")):
+        return "¿Google, Meta y la nube facturan a esta sociedad? ¿Los pagáis con tarjeta o por factura?"
+    return "¿Quién paga hoteles, vuelos y proveedores: vosotros, una agencia o la matriz? ¿Con tarjeta o por transferencia?"
+
+
+def hoja_por_confirmar(wb, rows):
+    ws = wb.create_sheet("Por confirmar (llamada)")
+    cab = [("#", 5), ("País", 7), ("Razón social", 40), ("NIF / NIPC", 14), ("Matriz", 32), ("Facturación (M€)", 13),
+           ("Gasto con tarjeta posible (M€/año)", 14), ("Tipo de gasto", 28), ("Pregunta para la llamada", 45),
+           ("Por qué no está en la lista", 55), ("Avisos y señales", 60), ("Web", 28)]
+    ws.append([c for c, _ in cab])
+    for i, r in enumerate(rows, 1):
+        ws.append([i, r.get("pais"), r["empresa_objetivo"], r.get("nif"), r.get("matriz_grupo"),
+                   num(r.get("facturacion_objetivo_meur")), num(r.get("gasto_tarjeta_estimado_meur")),
+                   r.get("tipo_gasto"), pregunta(r), r.get("motivo_reserva") or r.get("logica_estimacion"),
+                   r.get("senales"), r.get("web")])
+    for row in ws.iter_rows():
+        for cell in row:
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
+    for j, (_, ancho) in enumerate(cab, 1):
+        ws.column_dimensions[get_column_letter(j)].width = ancho
+        ws.cell(1, j).font = Font(bold=True, color="FFFFFF")
+        ws.cell(1, j).fill = PatternFill("solid", fgColor="191C1F")
+    ws.freeze_panes = "D2"
+    ws.auto_filter.ref = ws.dimensions
+
+
+def escribir_xlsx(rows, path, titulo, confirmar=()):
     wb = Workbook()
     ws = wb.active
     ws.title = titulo[:31]
@@ -104,6 +153,8 @@ def escribir_xlsx(rows, path, titulo):
         ws.column_dimensions[get_column_letter(j)].width = ANCHOS.get(c, 14)
     ws.freeze_panes = "E2"
     ws.auto_filter.ref = ws.dimensions
+    if confirmar:
+        hoja_por_confirmar(wb, confirmar)
     wb.save(path)
 
 
@@ -143,9 +194,10 @@ def main():
     out = os.path.join(BASE, "output")
     os.makedirs(out, exist_ok=True)
     del_dia = [r for r in todas if r.get("fecha") == fecha]
-    escribir_xlsx(del_dia, os.path.join(out, f"Prospeccion_{fecha}.xlsx"), f"Nuevas {fecha}")
-    escribir_xlsx(todas, os.path.join(out, "Prospeccion_MAESTRO.xlsx"), "Maestro")
-    print(f"{len(nuevas)} empresas nuevas ({dup} duplicadas descartadas). Maestro: {len(todas)}.")
+    confirmar = por_confirmar(todas)
+    escribir_xlsx(del_dia, os.path.join(out, f"Prospeccion_{fecha}.xlsx"), f"Nuevas {fecha}", confirmar)
+    escribir_xlsx(todas, os.path.join(out, "Prospeccion_MAESTRO.xlsx"), "Maestro", confirmar)
+    print(f"{len(nuevas)} empresas nuevas ({dup} duplicadas descartadas). Maestro: {len(todas)}. Por confirmar: {len(confirmar)}.")
 
 
 if __name__ == "__main__":

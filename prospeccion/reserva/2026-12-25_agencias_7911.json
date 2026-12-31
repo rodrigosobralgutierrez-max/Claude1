@@ -12,10 +12,11 @@
     "tipo_gasto": "Travel (grupos, congresos, viaje de empresa)",
     "que_venderle": "Tarjetas virtuales por grupo o congreso y tarjeta para viaje de empresa",
     "logica_estimacion": "FACTURACIÓN: el importe exacto no es público (campo vacío), pero queda acotado entre 21,52 y 21,54 M€ en 2025. elEconomista ordena el ranking nacional por ventas: la sociedad está en el puesto 11.380, entre dos empresas con ventas publicadas de 21.517.198 € y 21.539.849 €. Hosteltur recoge cerca de 30 M€ previstos para 2025, probablemente con Puente Club (deducción). CÁLCULO con el reparto de 2019 (grupos 38%, empresa 33%, vacacional 29%): grupos 8,2 M€ x 85% x 8% = 0,56; empresa 7,1 M€ x 5% = 0,35; vacacional 0 (se paga al mayorista). Total 0,9 M€. Porcentajes: hipótesis propias. A RESERVA por quedar bajo 1 M€; es la primera a rescatar.",
-    "senales": "[Ranking 2025] Ventas 2025: entre 21.52 y 21.54 M€ (deducido por su puesto entre dos empresas con cifra), puesto 11380 de elEconomista. Ventas +30,6% en 2025. 55 empleados en la sociedad y más de 80 en el grupo. Departamentos de receptivo, grupos, peregrinaciones, congresos y empresa. Compró Foster Viajes en 2023 y lanzó la marca premium Narita. CEO: José Manuel Lastra. Preguntar cuánto pagan con tarjeta en grupos y congresos.",
+    "senales": "[Ranking 2025] Ventas 2025: entre 21.52 y 21.54 M€ (deducido por su puesto entre dos empresas con cifra), puesto 11380 de elEconomista. Ventas +30,6% en 2025. 55 empleados en la sociedad y más de 80 en el grupo. Departamentos de receptivo, grupos, peregrinaciones, congresos y empresa. Compró Foster Viajes en 2023 y lanzó la marca premium Narita. CEO: José Manuel Lastra. Preguntar cuánto pagan con tarjeta en grupos y congresos. [Rescate 31-12] Se presentó al acuerdo marco de agencia de viajes de la Fundación Progreso y Salud (expediente 1030_2024; adjudicación no confirmada). Un directorio la describe como receptivo de servicio completo (congresos, incentivos, alojamiento).",
     "web": "https://trianaviajes.com",
-    "fuentes": "https://ranking-empresas.eleconomista.es/ranking_empresas_nacional.html?qPagina=114 ; https://www.einforma.com/informacion-empresa/viajes-triana ; https://www.hosteltur.com/172518_viajes-triana-rozara-los-30m-de-facturacion-en-el-ano-de-su-35-aniversario.html ; https://www.hosteltur.com/133937_viajes-triana-cumple-30-anos-con-record-de-ventas-casi-25-m-un-4-mas.html",
-    "confianza": "media"
+    "fuentes": "https://ranking-empresas.eleconomista.es/ranking_empresas_nacional.html?qPagina=114 ; https://www.einforma.com/informacion-empresa/viajes-triana ; https://www.hosteltur.com/172518_viajes-triana-rozara-los-30m-de-facturacion-en-el-ano-de-su-35-aniversario.html ; https://www.hosteltur.com/133937_viajes-triana-cumple-30-anos-con-record-de-ventas-casi-25-m-un-4-mas.html ; https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/278788 (extracto) ; https://dmc.travel/listing/viajes-triana/ (extracto)",
+    "confianza": "media",
+    "motivo_reserva": "[31-12] Sin prueba de quién paga los hoteles de grupos y congresos: no se hallaron ofertas de empleo ni condiciones. La estimación sigue en 0,9 M€, bajo el mínimo. Pregunta: qué parte de hoteles de grupos y congresos se paga con tarjeta."
   },
   {
     "pais": "ES",
@@ -30,10 +31,11 @@
     "tipo_gasto": "Travel (hoteles, tren, vuelos fuera de BSP)",
     "que_venderle": "Tarjetas virtuales por cliente o viaje para hoteles y aerolíneas de bajo coste",
     "logica_estimacion": "FACTURACIÓN: el importe exacto no es público (campo vacío), pero queda acotado entre 31,45 y 31,48 M€ en 2025. elEconomista ordena el ranking nacional por ventas: la sociedad está en el puesto 7.963, entre dos empresas con ventas publicadas de 31.453.076 € y 31.477.263 €. CÁLCULO: 31,45 M€ x 3% que paga la agencia con su tarjeta = 0,9 M€. El 3% es hipótesis propia y prudente, porque no se sabe si en hoteles paga la agencia o el cliente, y los vuelos van por BSP. A RESERVA hasta confirmarlo.",
-    "senales": "[Ranking 2025] Ventas 2025: entre 31.45 y 31.48 M€ (deducido por su puesto entre dos empresas con cifra), puesto 7963 de elEconomista. Bermeo (Bizkaia), fundada en 1988, familia Vilar Beitia; administradora: Leixuri Vilar. Un directorio la describe como especialista en empresas, industria y sector naval, con 5 oficinas y miembro de IATA. 47 empleados. Ventas +11,8% en 2024 y -0,4% en 2025. Pregunta clave: quién pone la tarjeta en hoteles y tren.",
+    "senales": "[Ranking 2025] Ventas 2025: entre 31.45 y 31.48 M€ (deducido por su puesto entre dos empresas con cifra), puesto 7963 de elEconomista. Bermeo (Bizkaia), fundada en 1988, familia Vilar Beitia; administradora: Leixuri Vilar. Un directorio la describe como especialista en empresas, industria y sector naval, con 5 oficinas y miembro de IATA. 47 empleados. Ventas +11,8% en 2024 y -0,4% en 2025. Pregunta clave: quién pone la tarjeta en hoteles y tren. [Rescate 31-12] También tiene oficina en Vigo (Turismo de Galicia).",
     "web": "no verificado",
-    "fuentes": "https://ranking-empresas.eleconomista.es/ranking_empresas_nacional.html?qPagina=80 ; https://www.einforma.com/informacion-empresa/viajes-amaia ; https://www.empresia.es/empresa/viajes-amaia/ ; https://prospeo.io/c/viajes-amaia",
-    "confianza": "baja"
+    "fuentes": "https://ranking-empresas.eleconomista.es/ranking_empresas_nacional.html?qPagina=80 ; https://www.einforma.com/informacion-empresa/viajes-amaia ; https://www.empresia.es/empresa/viajes-amaia/ ; https://prospeo.io/c/viajes-amaia ; https://www.turismo.gal/recurso/-/detalle/280378542/viajes-amaia-s.a.?langId=en_US (extracto)",
+    "confianza": "baja",
+    "motivo_reserva": "[31-12] Sin prueba de quién pone la tarjeta en hoteles y tren; no se hallaron contratos públicos ni ofertas. La estimación sigue en 0,9 M€."
   },
   {
     "pais": "ES",
@@ -102,10 +104,11 @@
     "tipo_gasto": "no verificado",
     "que_venderle": "Por definir tras conocer la actividad",
     "logica_estimacion": "FACTURACIÓN: el importe exacto no es público (campo vacío), pero queda acotado entre 26,48 y 26,52 M€ en 2025. elEconomista ordena el ranking nacional por ventas: la sociedad está en el puesto 9.389, entre dos empresas con ventas publicadas de 26.478.962 € y 26.522.946 €. GASTO: sin estimar, porque no se ha podido confirmar a quién vende ni qué compra. A RESERVA.",
-    "senales": "[Ranking 2025] Ventas 2025: entre 26.48 y 26.52 M€ (deducido por su puesto entre dos empresas con cifra), puesto 9389 de elEconomista. Las Palmas. 26,5 M€ con solo 8 empleados. Ventas +57,4% en 2024 y -1,4% en 2025. Objeto social: agencia, operador turístico, reservas y centro de llamadas. Administrador: Manuel Caballero Álvarez. Sin web localizada. Si compra hoteles o vuelos para revender, el potencial es alto: una llamada lo aclara.",
+    "senales": "[Ranking 2025] Ventas 2025: entre 26.48 y 26.52 M€ (deducido por su puesto entre dos empresas con cifra), puesto 9389 de elEconomista. Las Palmas. 26,5 M€ con solo 8 empleados. Ventas +57,4% en 2024 y -1,4% en 2025. Objeto social: agencia, operador turístico, reservas y centro de llamadas. Administrador: Manuel Caballero Álvarez. Sin web localizada. Si compra hoteles o vuelos para revender, el potencial es alto: una llamada lo aclara. [Rescate 31-12] Cambió el objeto social en enero de 2025 a agencia, operador turístico, reservas y centro de llamadas (BORME).",
     "web": "no verificado",
-    "fuentes": "https://ranking-empresas.eleconomista.es/ranking_empresas_nacional.html?qPagina=94 ; https://www.einforma.com/informacion-empresa/soluciones-integrales-vacacionales ; https://www.empresia.es/empresa/soluciones-integrales-vacacionales/",
-    "confianza": "baja"
+    "fuentes": "https://ranking-empresas.eleconomista.es/ranking_empresas_nacional.html?qPagina=94 ; https://www.einforma.com/informacion-empresa/soluciones-integrales-vacacionales ; https://www.empresia.es/empresa/soluciones-integrales-vacacionales/ ; https://infonif.economia3.com/ficha-empresa/soluciones-integrales-vacacionales-sl",
+    "confianza": "baja",
+    "motivo_reserva": "[31-12] Sigue sin saberse qué vende ni qué compra: ninguna mención en búsquedas. Solo la aclara una llamada o la memoria de cuentas."
   },
   {
     "pais": "ES",

@@ -30,10 +30,11 @@
     "tipo_gasto": "Travel (hoteles, vuelos, coches de alquiler, manutención de equipos)",
     "que_venderle": "Tarjetas para jefes de equipo y virtuales por obra; control de gastos y multidivisa",
     "logica_estimacion": "CÁLCULO: 28,8 M€ x 4% = 1,2 M€. A RESERVA: sus ofertas hablan de compensación por desplazamientos, que puede ir en nómina. Porcentajes: hipótesis propias, no dato de la empresa.",
-    "senales": "[Ranking 2025] Ventas entre 28,82 y 28,87 M€ (horquilla DEDUCIDA por su puesto 8669 entre dos empresas con cifra). Antes TAMOIN GREEN TECHNOLOGIES SL: construcción, montaje y mantenimiento de parques eólicos. Ofertas de Revergy piden disponibilidad total para viajar y puestos itinerantes (Bélgica); no se sabe qué sociedad contrata. 50 M€ es la previsión de facturación del grupo según prensa. Lars Becker, presidente de Voltan, es apoderado: abordar a la vez que MONTAJES MECANICOS Y PUESTAS EN MARCHA JR.",
+    "senales": "[Ranking 2025] Ventas entre 28,82 y 28,87 M€ (horquilla DEDUCIDA por su puesto 8669 entre dos empresas con cifra). Antes TAMOIN GREEN TECHNOLOGIES SL: construcción, montaje y mantenimiento de parques eólicos. Ofertas de Revergy piden disponibilidad total para viajar y puestos itinerantes (Bélgica); no se sabe qué sociedad contrata. 50 M€ es la previsión de facturación del grupo según prensa. Lars Becker, presidente de Voltan, es apoderado: abordar a la vez que MONTAJES MECANICOS Y PUESTAS EN MARCHA JR. [Rescate 31-12] Empresia no publica el CIF; constituida el 11-06-2024, capital 5.000 €. Los extractos de ofertas de Revergy son de técnicos de mantenimiento con base fija (Tortosa, Ourense) y vehículo compartido, sin mención de hotel.",
     "web": "",
-    "fuentes": "https://www.empresia.es/empresa/revergy-wind-espana/ ; https://revergy.ofertas-trabajo.infojobs.net/ ; https://capital-riesgo.es/es/articles/henko-partners-y-gtm-se-unen-para-formar-un-independent-service-provider-de-referencia-para-parques-e-licos-y-fotovoltaicos/ ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
-    "confianza": "baja"
+    "fuentes": "https://www.empresia.es/empresa/revergy-wind-espana/ ; https://revergy.ofertas-trabajo.infojobs.net/ ; https://capital-riesgo.es/es/articles/henko-partners-y-gtm-se-unen-para-formar-un-independent-service-provider-de-referencia-para-parques-e-licos-y-fotovoltaicos/ ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista) ; https://www.infojobs.net/tortosa/tecnico-m/of-i36414fc7e0436a92da7c2c1d0cb703 (extracto)",
+    "confianza": "baja",
+    "motivo_reserva": "[31-12] Indicio más débil que ayer: puestos de base fija y ninguna oferta con alojamiento pagado. Falta el NIF, qué sociedad contrata y si paga hotel o dieta."
   },
   {
     "pais": "ES",
@@ -66,10 +67,11 @@
     "tipo_gasto": "Travel y regalos para canjear puntos; ads",
     "que_venderle": "Tarjetas virtuales por proveedor de viajes y regalos",
     "logica_estimacion": "Sin estimación: no se sabe si los viajes los paga ella, su filial VIAJES AME SA o un proveedor externo. Orientación: haría falta un 3% de las ventas para llegar a 1 M€.",
-    "senales": "[Ranking 2025] Ventas entre 33,52 y 33,63 M€ (horquilla DEDUCIDA por su puesto 7471 entre dos empresas con cifra). Gestiona el programa Travel Club, con reserva de viajes y canje de puntos en su aplicación. La filial VIAJES AME SA consta en el encargo del director; no se ha vuelto a comprobar. En la web figuran como socios Repsol, Eroski, BBVA e Iberia.",
+    "senales": "[Ranking 2025] Ventas entre 33,52 y 33,63 M€ (horquilla DEDUCIDA por su puesto 7471 entre dos empresas con cifra). Gestiona el programa Travel Club, con reserva de viajes y canje de puntos en su aplicación. La filial VIAJES AME SA consta en el encargo del director; no se ha vuelto a comprobar. En la web figuran como socios Repsol, Eroski, BBVA e Iberia. [Rescate 31-12] Comprobado: VIAJES AME SA (A81623597) comparte sede y web, es agencia mayorista y minorista y tiene 4 empleados según Empresia.",
     "web": "https://www.travelclub.es",
-    "fuentes": "https://infonif.economia3.com/ficha-empresa/air-miles-espana-sa ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
-    "confianza": "baja"
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/air-miles-espana-sa ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista) ; https://www.empresia.es/empresa/viajes-ame/",
+    "confianza": "baja",
+    "motivo_reserva": "[31-12] Baja prioridad: existe una agencia propia para los viajes, así que lo probable es que los compre ella y no Air Miles (inferencia). Quedarían regalos y anuncios, sin prueba. Falta: condiciones de reserva de travelclub.es."
   },
   {
     "pais": "ES",
@@ -84,10 +86,11 @@
     "tipo_gasto": "Combustible y asistencia en aeropuertos sin contrato, tasas, hoteles y vuelos de tripulación",
     "que_venderle": "Tarjetas por avión y tripulación, multidivisa",
     "logica_estimacion": "CÁLCULO: 29,4 M€ x 4% = 1,2 M€. A RESERVA: no consta si paga combustible y escalas con tarjeta o a crédito. Porcentajes: hipótesis propias, no dato de la empresa.",
-    "senales": "[Ranking 2025] Ventas entre 29,42 y 29,47 M€ (horquilla DEDUCIDA por su puesto 8475 entre dos empresas con cifra). Operadora de vuelos chárter en jets con base en A Coruña; un directorio le atribuye 12 aviones (sin verificar). Administrador único: OCEAN NORTH PROJECTS S.L.",
+    "senales": "[Ranking 2025] Ventas entre 29,42 y 29,47 M€ (horquilla DEDUCIDA por su puesto 8475 entre dos empresas con cifra). Operadora de vuelos chárter en jets con base en A Coruña; un directorio le atribuye 12 aviones (sin verificar). Administrador único: OCEAN NORTH PROJECTS S.L. [Rescate 31-12] Un perfil de LinkedIn menciona vuelos de trasplante de órganos. Páxinas Galegas repite la flota de 12 aviones.",
     "web": "https://atlanticairsolutions.com",
-    "fuentes": "https://infonif.economia3.com/ficha-empresa/atlantic-air-solutions-sl ; https://aviapages.com/company/atlantic-air-solutions ; https://airhex.com/es/aerolineas/atlantic-air-solutions/ ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
-    "confianza": "baja"
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/atlantic-air-solutions-sl ; https://aviapages.com/company/atlantic-air-solutions ; https://airhex.com/es/aerolineas/atlantic-air-solutions/ ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista) ; https://www.paxinasgalegas.es/atlantic-air-solutions-717471em.html (extracto)",
+    "confianza": "baja",
+    "motivo_reserva": "[31-12] Sin prueba de cómo paga combustible, asistencia y hoteles de tripulación; no se hallaron ofertas ni memoria. Pregunta: combustible con tarjeta o a crédito."
   },
   {
     "pais": "ES",
@@ -102,10 +105,11 @@
     "tipo_gasto": "Ads de espectáculos, giras y viajes de eventos",
     "que_venderle": "Tarjetas virtuales por espectáculo y por evento",
     "logica_estimacion": "CÁLCULO: 23,0 M€ x 5% = 1,1 M€ entre anuncios, giras y eventos. A RESERVA: sin prueba de compra directa ni desglose por sociedad del grupo. Porcentajes: hipótesis propias, no dato de la empresa.",
-    "senales": "[Ranking 2025] Ventas 22,95 M€, cifra PUBLICADA en elEconomista, puesto 10709. Produce y exporta espectáculos, gestiona teatros y tiene agencia de eventos (Focus Events). Infonif la muestra como cabecera de su grupo.",
+    "senales": "[Ranking 2025] Ventas 22,95 M€, cifra PUBLICADA en elEconomista, puesto 10709. Produce y exporta espectáculos, gestiona teatros y tiene agencia de eventos (Focus Events). Infonif la muestra como cabecera de su grupo. [Rescate 31-12] La sociedad ganó en septiembre de 2025 un contrato de Barcelona Activa para servicios de auditorio y salas (TED 674832-2025).",
     "web": "",
-    "fuentes": "https://infonif.economia3.com/ficha-empresa/serveis-del-espectacle-focus-sa ; https://www.eventoplus.com/en/supplier/focus-events/ ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
-    "confianza": "baja"
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/serveis-del-espectacle-focus-sa ; https://www.eventoplus.com/en/supplier/focus-events/ ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista) ; https://ted.europa.eu/es/notice/674832-2025/pdf (extracto)",
+    "confianza": "baja",
+    "motivo_reserva": "[31-12] Contrata a su nombre, pero no se halló prueba de compra de anuncios ni de viajes. Mirar el centro de transparencia de Google desde un navegador."
   },
   {
     "pais": "ES",
@@ -120,10 +124,11 @@
     "tipo_gasto": "Travel (alojamiento de pilotos y mecánicos en bases) y repuestos",
     "que_venderle": "Tarjetas por base y tripulación",
     "logica_estimacion": "CÁLCULO: 27,2 M€ x 4% = 1,1 M€. A RESERVA: no hay prueba de quién paga el alojamiento. Porcentajes: hipótesis propias, no dato de la empresa.",
-    "senales": "[Ranking 2025] Ventas entre 27,16 y 27,17 M€ (horquilla DEDUCIDA por su puesto 9179 entre dos empresas con cifra). Aviación de extinción de incendios, Utrera; más de 35 aviones Fire Boss según una publicación de LinkedIn (sin verificar). Administradores de la familia Martínez. Gasto muy concentrado en verano.",
+    "senales": "[Ranking 2025] Ventas entre 27,16 y 27,17 M€ (horquilla DEDUCIDA por su puesto 9179 entre dos empresas con cifra). Aviación de extinción de incendios, Utrera; más de 35 aviones Fire Boss según una publicación de LinkedIn (sin verificar). Administradores de la familia Martínez. Gasto muy concentrado en verano. [Rescate 31-12] El pliego general de medios aéreos (RD 1525/2010) fija que el precio por día cubre los gastos de pilotos y personal de mantenimiento en la base asignada, y la hora de vuelo el combustible: los paga el contratista. Opera lejos de Utrera: lote 6 estatal de 2024 en Son Bonet, Mallorca (753.200 €, BOE).",
     "web": "",
-    "fuentes": "https://infonif.economia3.com/ficha-empresa/martinez-ridao-aviacion-sl ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
-    "confianza": "baja"
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/martinez-ridao-aviacion-sl ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista) ; https://www.boe.es/buscar/act.php?id=BOE-A-2010-18068 ; https://www.boe.es/boe/dias/2025/02/24/pdfs/BOE-B-2025-6627.pdf",
+    "confianza": "baja",
+    "motivo_reserva": "[31-12] Indicio nuevo y bueno: el coste de tripulación y combustible en base es de la empresa. Falta: si aloja con hotel pagado por ella o con dieta en nómina, y si el combustible va a crédito. La estimación (1,1 M€) queda pegada al mínimo."
   },
   {
     "pais": "ES",

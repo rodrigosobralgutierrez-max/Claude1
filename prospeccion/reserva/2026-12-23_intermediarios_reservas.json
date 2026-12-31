@@ -12,10 +12,11 @@
     "tipo_gasto": "Travel (entradas y alojamiento) + Ads",
     "que_venderle": "Tarjeta con cashback para Ads y proveedores + cobro multidivisa",
     "logica_estimacion": "Puesto nacional 19.340 en 2024 = ~15,3 M€. Cifra de cribado por puesto (295.000/puesto), no es facturación publicada. CONTRADICCIÓN: Empresia da ventas de ~2,5 M€ (año no indicado, quizá antiguo). Supuestos propios sobre 15,3 M€: 85% de coste (13 M€) x 8% con tarjeta = 1,0 M€ + Ads 3% = 0,5 M€. Con 2,5 M€ de ventas no llegaría a 1 M€.",
-    "senales": "[Ranking 2025] Ventas 2025: entre 17.60 y 17.64 M€ (deducido por su puesto entre dos empresas con cifra), puesto 13686 de elEconomista. Se presenta como el principal vendedor de entradas de los clubes de Ibiza; su aviso legal dice que actúa solo como intermediaria. Puesto 121 del CNAE 7911 en 2024. Mirar las cuentas antes de llamar.",
+    "senales": "[Ranking 2025] Ventas 2025: entre 17.60 y 17.64 M€ (deducido por su puesto entre dos empresas con cifra), puesto 13686 de elEconomista. Se presenta como el principal vendedor de entradas de los clubes de Ibiza; su aviso legal dice que actúa solo como intermediaria. Puesto 121 del CNAE 7911 en 2024. Mirar las cuentas antes de llamar. [Rescate 31-12] Tamaño aclarado: 17,6 M€ por puesto en 2025; los 2,5 M€ de Empresia no son un dato real (ver aprendizajes).",
     "web": "https://www.ibiza-spotlight.com",
     "fuentes": "https://ranking-empresas.eleconomista.es/IBIZA-SPOTLIGHT.html ; https://www.ibiza-spotlight.com/disclaimer ; https://www.ibiza-spotlight.com/about-us ; https://www.empresia.es/empresa/ibiza-spotlight/",
-    "confianza": "baja"
+    "confianza": "baja",
+    "motivo_reserva": "[31-12] Falta prueba de que compre anuncios a su nombre: no se hallaron ofertas ni casos. Es intermediaria en entradas, así que el importe de la entrada puede no ser gasto suyo. Mirar el centro de transparencia de Google desde un navegador."
   },
   {
     "pais": "ES",
@@ -51,24 +52,6 @@
     "senales": "[Ranking 2025] Ventas 2025: entre 17.96 y 18.01 M€ (deducido por su puesto entre dos empresas con cifra), puesto 13448 de elEconomista. Puesto 95 del CNAE 7911 en 2024 (98 en el listado de 2025). Domicilio en Gremi Fusters 23, Palma (cambios de 2025). Apoderado Francisco Escánez Segala.",
     "web": "no verificado",
     "fuentes": "https://ranking-empresas.eleconomista.es/ATLANTIDA-TOURS-VIATGES.html ; https://infonif.economia3.com/ficha-empresa/atlantida-tours-viatges-sa",
-    "confianza": "baja"
-  },
-  {
-    "pais": "ES",
-    "vertical": "Servicios de reservas CNAE 7990 (posible receptivo, sin comprobar)",
-    "empresa_objetivo": "EURO INCOMING, S.L.",
-    "nif": "B17150442",
-    "facturacion_objetivo_meur": 34.0,
-    "anio_facturacion": "2025",
-    "matriz_grupo": "",
-    "facturacion_grupo_meur": null,
-    "gasto_tarjeta_estimado_meur": null,
-    "tipo_gasto": "Travel (por confirmar)",
-    "que_venderle": "Por definir cuando se confirme la actividad",
-    "logica_estimacion": "37,95 M€ según el listado sectorial de elEconomista (año 2024 según el encargo; el listado no lo rotula). Por encima del máximo de ~35 M€. Gasto con tarjeta sin estimar: no se ha confirmado qué hace.",
-    "senales": "[Ranking 2025] Ventas 2025: 33.98 M€ publicados, puesto 7393 de elEconomista. Dato anterior: 37.95 M€ (2024). Barcelona, constituida en 1987, auditada por Grant Thornton. El encargo indica una caída del 16%; no se han encontrado ventas de 2025, que podrían dejarla en rango. Por el nombre puede ser un receptivo: contrastar con el lote de receptivos para no duplicar.",
-    "web": "no verificado",
-    "fuentes": "https://ranking-empresas.eleconomista.es/sector-7990.html ; https://infonif.economia3.com/ficha-empresa/euro-incoming-sl",
     "confianza": "baja"
   },
   {

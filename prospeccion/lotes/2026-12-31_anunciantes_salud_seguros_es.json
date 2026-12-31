@@ -1,0 +1,20 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Seguro de viaje online",
+    "empresa_objetivo": "SMART INSURANCE CORREDURIA DE SEGUROS SL.",
+    "nif": "B66843798",
+    "facturacion_objetivo_meur": 24.3,
+    "anio_facturacion": 2025,
+    "matriz_grupo": "HEYMONDO TRAVEL SERVICES S.L. (socio y administrador único). Mayoría del grupo en manos de J.C. Flowers & Co. desde febrero de 2025, según prensa",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 1.45,
+    "tipo_gasto": "Ads (Google sobre todo, y Meta)",
+    "que_venderle": "Tarjetas virtuales con cashback, una por mercado y plataforma (Google Ads, Meta), con límites por campaña. Después, cuenta multidivisa para sus mercados exteriores.",
+    "logica_estimacion": "24,3 M€ x 10% en Google y Meta = 2,4 M€; 60% con tarjeta = 1,45 M€. Los dos porcentajes son supuestos propios (10% es el mínimo de la horquilla orientativa del director, 10-20%). Fuera del cálculo: afiliados, comparadores, primas y nóminas. Contraste: la oferta pide experiencia con más de 100.000 € al mes; si ese fuera su presupuesto serían 1,2 M€ al año, pero es un requisito del candidato, no un gasto publicado. Por debajo de un 41% pagado con tarjeta no llega a 1 M€.",
+    "senales": "[Ranking 2025] Ventas 2025 entre 24,27 y 24,32 M€, deducidas por su puesto 10140 entre dos empresas con cifra (no publicadas). PRUEBA DE COMPRA: ofertas de Heymondo para \"Traffic Acquisition Specialist/Manager (Paid Media)\" que gestionan Google Ads y Meta en cinco mercados, con la mayor parte del presupuesto en Google; piden experiencia con más de 100.000 € al mes y dependen del CMO. Leído en extractos de búsqueda de portales de empleo, sin fecha exacta y sin razón social en la oferta. SOCIEDAD: el aviso legal de heymondo.com dice que la web es de Smart Insurance Correduría de Seguros S.L., con el mismo NIF (extracto). POR CONFIRMAR EN LA PRIMERA LLAMADA: 1) si Google y Meta facturan a esta sociedad o a la matriz; 2) si pagan con tarjeta o con factura mensual. Prensa italiana de 2026: 130 empleados y objetivo de 41 M€, sin acuerdo entre medios sobre si es todo el grupo o solo Italia; puede ser primas y no ventas contables. AVISO: hay reclamaciones de clientes en OCU por siniestros denegados y reembolsos, alguna resuelta; no se encontraron sanciones. Controlada por un fondo: la tesorería puede decidirse en el grupo.",
+    "web": "https://heymondo.com",
+    "fuentes": "prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista) ; https://infonif.economia3.com/ficha-empresa/smart-insurance-correduria-de-seguros-sl ; en extracto de búsqueda: https://www.qualifiedfinder.com/jobs/traffic-acquisition-specialist--paid-media-2957128375 ; https://www.jobleads.com/es/job/traffic-acquisition-specialist-paid-media--barcelona--e0b09596ec74cf5a1dd1533788095ae08 ; https://heymondo.com/disclaimer ; https://heymondo.com/basic-information ; https://elreferente.es/?p=177494 ; https://www.qualitytravel.it/heymondo-obiettivo-2026-41-milioni-di-euro-di-fatturato-in-italia/185177 ; https://www.ocu.org/reclamar/empresas/heymondo/294EAF4E-50D9F2D4D",
+    "confianza": "media"
+  }
+]

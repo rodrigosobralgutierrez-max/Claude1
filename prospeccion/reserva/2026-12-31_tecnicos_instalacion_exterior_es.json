@@ -1,0 +1,38 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Técnicos propios desplazados (refractario e instalación industrial)",
+    "empresa_objetivo": "PASEK ESPAÑA SAU",
+    "nif": "A33014465",
+    "facturacion_objetivo_meur": 31.9,
+    "anio_facturacion": 2025,
+    "matriz_grupo": "GRUPO PIRE GONZALEZ SL (B74216276); hermana: PASEK MINERALES SA (A70203286)",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 0.7,
+    "tipo_gasto": "Travel (alojamiento, vuelos, coches y manutención de personal desplazado)",
+    "que_venderle": "Tarjetas para jefes de obra y virtuales por obra (alojamiento, vuelos, coches) con cashback; límites y control de gastos por proyecto",
+    "logica_estimacion": "CÁLCULO: 345 empleados x 10% desplazados de media (35) x 200 noches x 90 € por persona y noche (cama y comidas) = 0,63 M€; más 35 x 10 viajes x 200 € = 0,07 M€. Total 0,7 M€: NO llega a 1 M€. Para 1 M€ harían falta unos 50 desplazados de media (14% de la plantilla). Solo la plantilla es dato; el 10%, las noches y los precios son hipótesis propias.",
+    "senales": "[Ranking 2025] Ventas entre 31,88 y 31,90 M€, cifra DEDUCIDA por su puesto (7855). PRUEBA (vista solo en extractos de búsqueda; los portales no se pueden abrir desde la sesión): (1) ficha EURES del 21-10-2022 que menciona a PASEK España, coordinador/a de movilidad de personal en Gante (Bélgica), con la función 'gestionar y coordinar los traslados y el alojamiento del personal de la empresa desplazado'; (2) oferta de Pasek de técnico/a de proyecto en el Foro de Empleo de la Universidad de Oviedo (marzo de 2026), con transporte y alojamiento a cargo de la empresa. Plantilla: 345 (Empresia). FALTA: número de desplazados hoy. AVISOS: existe una sociedad PASEK BELGIË que podría pagar parte de esos gastos (vínculo no verificado); la prueba principal es de 2022; no se sabe si los pisos se pagan con tarjeta o transferencia. PREGUNTA DE LLAMADA: ¿cuánta gente tenéis hoy durmiendo fuera, quién reserva y cómo se paga?",
+    "web": "https://www.pasek.es",
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/pasek-espana-sa ; https://www.empresia.es/empresa/pasek-espana/ ; https://www.unioviedo.es/foro_empleo/wp-content/uploads/2026/03/Pasek-1.pdf (extracto) ; https://servicios3.jcyl.es/enbo/siau/contenido/MmFsUmVwQXhKcFRuOVMyNmwxU0xENWNJdTdrQTNrcHc0WEpjTW5meWc5cz0%3D (extracto) ; https://busibee.be/en/0720913797-pasek-belgie.md (extracto) ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
+    "confianza": "baja"
+  },
+  {
+    "pais": "ES",
+    "vertical": "Cooperación internacional y asistencia técnica",
+    "empresa_objetivo": "DT GLOBAL IDEV EUROPE SL.",
+    "nif": "B79217279",
+    "facturacion_objetivo_meur": 33.85,
+    "anio_facturacion": 2025,
+    "matriz_grupo": "DT GLOBAL HOLDING ESPAÑA FUNDADA 2019 SL (socio único); grupo DT Global",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 0.7,
+    "tipo_gasto": "Travel (vuelos, hoteles y eventos de expertos en misión)",
+    "que_venderle": "Tarjetas virtuales por proyecto para vuelos y hoteles; cuenta multidivisa y FX para gastos en destino",
+    "logica_estimacion": "CÁLCULO: 33,85 M€ x 4% en viajes (mínimo del rango orientativo del director) = 1,35 M€; x 50% pagable con tarjeta = 0,7 M€. NO llega a 1 M€ de forma prudente. Ambos porcentajes son hipótesis, no dato de la empresa.",
+    "senales": "[Ranking 2025] Ventas entre 33,82 y 33,88 M€, cifra DEDUCIDA por su puesto (7419). INDICIO, no prueba: la Comisión Europea (INTPA) adjudicó a esta sociedad 6,29 M€ de asistencia técnica en Sudáfrica (agosto de 2023 a agosto de 2027), visto en extracto. 61 empleados (Empresia). Antes AECOM International Development Europe SL. FALTA: prueba de que Madrid compra los viajes. AVISOS: los expertos pueden reservar por su cuenta y pasar el gasto; puede haber agencia de viajes a crédito o decisión fuera de España. PREGUNTA DE LLAMADA: ¿quién compra vuelos y hoteles de los expertos, y con qué medio de pago?",
+    "web": "https://dt-global.com",
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/dt-global-idev-europe-sl ; https://www.empresia.es/empresa/dt-global-idev-europe/ ; https://allbusiness.africa/contract-awards/za-dt-global-idev-europe-slu-technical-assistance-facility-to-support-sustainable-infrastruct-999150366 (extracto) ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
+    "confianza": "baja"
+  }
+]
