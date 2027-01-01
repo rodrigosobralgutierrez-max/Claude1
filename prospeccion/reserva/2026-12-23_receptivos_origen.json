@@ -1,25 +1,6 @@
 [
   {
     "pais": "ES",
-    "vertical": "Receptivo B2B España-Marruecos",
-    "empresa_objetivo": "GRUPO ARMITOUR TRAVEL SERVICIOS TURISTICOS, S.L.U.",
-    "nif": "B19689405",
-    "facturacion_objetivo_meur": null,
-    "anio_facturacion": null,
-    "matriz_grupo": "",
-    "facturacion_grupo_meur": null,
-    "gasto_tarjeta_estimado_meur": 1.4,
-    "tipo_gasto": "Travel (hoteles, entradas, restaurantes y guías)",
-    "que_venderle": "Virtuales por grupo; pagos y cambio EUR/MAD",
-    "logica_estimacion": "Facturación NO verificada: el equivalente en M€ sale de la regla de cribado 295.000/puesto nacional y no es un dato de cuentas. Puesto nacional 20.966 con datos de 2024 (~14 M€ por cribado). Cálculo: 14 M€ x 85 % x 12 % = 1,4 M€ (porcentajes hipotéticos). En reserva porque probablemente está por debajo de 15 M€.",
-    "senales": "Sube 8.623 puestos en 2024; resultado 2025 positivo. Inició operaciones en 2019. Trabaja con agencias y operadores de España, Portugal, Marruecos y Francia. Primera a promover si las cuentas de 2025 superan 15 M€. [Rescate 31-12] Granada. 14 empleados según Empresia. No está en la tabla 2025.",
-    "web": "no verificado",
-    "fuentes": "https://ranking-empresas.eleconomista.es/GRUPO-ARMITOUR-TRAVEL-SERVICIOS-TURISTICOS.html ; https://www.populer.com/armitour-1533355/view ; https://infonif.economia3.com/ficha-empresa/grupo-armitour-travel-servicios-turisticos-sl ; https://www.empresia.es/empresa/grupo-armitour-travel-servicios-turisticos/",
-    "confianza": "baja",
-    "motivo_reserva": "[31-12] Tamaño sin resolver: elEconomista limitó el acceso y ninguna otra fuente da cifra. Al no estar en la tabla, factura menos de ~17 M€. Consultar su puesto de 2025: si pasa de ~16.500, descartar."
-  },
-  {
-    "pais": "ES",
     "vertical": "Grandes viajes – turoperador EMISOR (no es receptivo)",
     "empresa_objetivo": "DESTINOS DEL MUNDO, S.L.",
     "nif": "B85873024",

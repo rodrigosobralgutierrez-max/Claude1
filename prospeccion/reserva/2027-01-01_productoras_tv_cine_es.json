@@ -1,0 +1,21 @@
+[
+  {
+    "pais": "ES",
+    "vertical": "Distribuidora de cine independiente",
+    "empresa_objetivo": "A CONTRACORRIENTE FILMS SL",
+    "nif": "B65117079",
+    "facturacion_objetivo_meur": 19.61,
+    "anio_facturacion": 2025,
+    "matriz_grupo": "",
+    "facturacion_grupo_meur": null,
+    "gasto_tarjeta_estimado_meur": 0.6,
+    "tipo_gasto": "Ads (estrenos, plataforma acontra+) y viajes a festivales",
+    "que_venderle": "Tarjetas virtuales por estreno para Google y Meta Ads con cashback",
+    "logica_estimacion": "CÁLCULO: 19,61 M€ x 3% en anuncios digitales pagados directamente = 0,59 M€: NO llega a 1 M€. El 3% es una HIPÓTESIS propia. Para 1 M€ hace falta el 5,1% de las ventas. Derechos de películas excluidos.",
+    "senales": "[Ranking 2025] Ventas de 19,61 M€ PUBLICADAS. Distribuidora independiente de Barcelona, también exhibidora (Cines Verdi) y con plataforma propia, acontra+ (extractos). Un cofundador dijo en una entrevista que debían dar más peso al marketing digital (extracto). El fondo Suma Capital compró un 40% en 2021 (extracto); en octubre de 2026 hubo reducción de capital y salida de un consejero (Infonif/BORME), por lo que el accionariado actual está sin verificar. PREGUNTA DE LLAMADA: ¿los anuncios de cada estreno los pagáis vosotros o una agencia de medios?",
+    "web": "no verificado",
+    "fuentes": "https://infonif.economia3.com/ficha-empresa/a-contracorriente-films-sl ; https://en.wikipedia.org/wiki/A_Contracorriente_Films (extracto) ; https://cineuropa.org/en/interview/387875/ (extracto) ; https://decine21.com/noticias/122223-a-contracorriente-films-suma-capital/amp (extracto) ; prospeccion/fuentes/ranking_nacional_2025.csv (elEconomista)",
+    "confianza": "baja",
+    "motivo_reserva": "El cálculo prudente da 0,6 M€ y no hay prueba de compra directa de anuncios. FALTA: inversión anual en anuncios digitales y si la paga una agencia."
+  }
+]
